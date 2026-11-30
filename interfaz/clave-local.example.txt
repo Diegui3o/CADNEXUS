@@ -1,0 +1,10 @@
+# PLANTILLA. La clave real NO se versiona.
+# Instalar-CADNEXUS.ps1 genera interfaz\clave-local.txt con 32 hex aleatorios.
+#
+# Regenerar manualmente en PowerShell:
+#   $bytes = New-Object byte[] 16
+#   [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+#   [BitConverter]::ToString($bytes).Replace('-','').ToLower() | Set-Content interfaz\clave-local.txt -NoNewline
+#
+# Usada como Bearer token del motor llama.cpp (--api-key-file).
+00000000000000000000000000000000
