@@ -1,0 +1,26 @@
+(defun c:IASELECCION (/ ss e d texto tmp f par valor n)
+  (setq ss (ssget "_I"))
+  (setq e (if (and ss (= (sslength ss) 1)) (ssname ss 0)
+            (car (nentsel "\nSelecciona el objeto o pulsa directamente el texto del tag: "))))
+  (cond
+    ((null e) (prompt "\nSeleccion cancelada."))
+    ((= 0 (getvar "DWGTITLED")) (prompt "\nGuarda el dibujo primero para identificar su ruta."))
+    (T
+     (setq d (entget e) texto "")
+     (if (member (cdr (assoc 0 d)) '("TEXT" "MTEXT" "ATTRIB"))
+       (foreach par d
+         (if (member (car par) '(1 3)) (setq texto (strcat texto (cdr par))))))
+     (setq tmp (vl-filename-mktemp "sel" "C:/IA-CAD/work/puente-lt" ".tmp"))
+     (while (findfile (strcat tmp ".seleccion")) (setq tmp (strcat tmp "x")))
+     (setq f (open tmp "w"))
+     (if f (progn
+       (foreach valor (list (strcat (getvar "DWGPREFIX") (getvar "DWGNAME"))
+                         (cdr (assoc 5 d)) (cdr (assoc 0 d)) texto)
+         (foreach n (vl-string->list valor) (princ (strcat (itoa n) " ") f))
+         (write-line "" f))
+       (close f)
+       (if (vl-file-rename tmp (strcat tmp ".seleccion"))
+         (prompt "\nSeleccion enviada. Pregunta en el chat: Que cambio aqui?")
+         (prompt "\nNo se pudo enviar la seleccion."))))))
+  (princ))
+(princ)

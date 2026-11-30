@@ -1,0 +1,59 @@
+﻿{
+    "fechaUtc":  "2026-11-25T23:08:00.7503022Z",
+    "tipo":  "candidato-contextual",
+    "proyecto":  "Ejemplo-02",
+    "tag":  "3210-IO1-ER1-014",
+    "evidencias":  [
+                       {
+                           "archivo":  "QLL-ENG-5EX-240005-342-DR-3210-IN2004_R0.dwg",
+                           "entidad":  "41A46",
+                           "capa":  "0",
+                           "cajetin":  "3A17B",
+                           "sector":  "TRANSFORMADORES DE MOLIENDA",
+                           "subarea":  "MOLIENDA",
+                           "titulo":  "SISTEMA DE DETECCIÓN Y ALARMA DE INCENDIOS - DIAGRAMA DE BLOQUES 4 DE 4",
+                           "codigo":  "QLL-ENG-5EX-240005-342-DR-3210-IN2004",
+                           "referencias":  [
+                                               "QLL-ENG-5EX-240005-342-DR-3210-IN2003"
+                                           ]
+                       },
+                       {
+                           "archivo":  "QLL-ENG-5EX-240005-342-DR-3210-IN5006_RB.dwg",
+                           "entidad":  "41A83",
+                           "capa":  "X-TEXT",
+                           "cajetin":  "3F946",
+                           "sector":  "TRANSFORMADORES DE MOLIENDA",
+                           "subarea":  "MOLIENDA",
+                           "titulo":  "SISTEMA DE DETECCIÓN Y ALARMA DE INCENDIOS - DIAGRAMA DE CONEXIONADO 6 DE 6",
+                           "codigo":  "QLL-ENG-5EX-240005-342-DR-3210-IN5006",
+                           "referencias":  [
+                                               "QLL-ENG-5EX-240005-342-DR-3210-IN7001",
+                                               "QLL-ENG-5EX-240005-342-DR-3210-IN5005",
+                                               "QLL-ENG-5EX-240005-342-DR-3210-IN5013"
+                                           ]
+                       }
+                   ],
+    "referenciaDirecta":  false,
+    "fuentes":  [
+                    {
+                        "archivo":  "QLL-ENG-5EX-240005-342-DR-3210-IN2004_R0.dwg",
+                        "sha256":  "adce45da27bbaff0fced7308f17be5f5754ade64ed26b8a55747b3a80bfd3d9b"
+                    },
+                    {
+                        "archivo":  "QLL-ENG-5EX-240005-342-DR-3210-IN5002_RAB.dwg",
+                        "sha256":  "400eaf97cc0acfe037e2505b23ff36db46d03e74a2ca80250b374a4836488817"
+                    },
+                    {
+                        "archivo":  "QLL-ENG-5EX-240005-342-DR-3210-IN5006_RB.dwg",
+                        "sha256":  "08f6b0be9c10dec435e2f561f53dba14a919beec7cccd8925085b3f11088130f"
+                    },
+                    {
+                        "archivo":  "QLL-ENG-5EX-240005-342-DR-3220-IN2002_R0.dwg",
+                        "sha256":  "5ef6080db13c975b823e42a1342505be402a4e697b04d0ee6c3b0f0bbf478dc8"
+                    },
+                    {
+                        "archivo":  "QLL-ENG-5EX-240005-342-DR-3220-IN5005_RAB.dwg",
+                        "sha256":  "ee4d969b0cc6b119ad730b18392efa2f473b929067fa63384d1b7b2aecfe2c95"
+                    }
+                ]
+}

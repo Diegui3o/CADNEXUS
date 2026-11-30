@@ -1,0 +1,5 @@
+Ejecuta Iniciar.cmd. Se abre Ensayo.dxf en AutoCAD LT y la consola del puente.
+En AutoCAD escribe APPLOAD y carga C:\IA-CAD\Proyecto-Puente-LT\ia-longitud.lsp.
+Escribe IALONGITUD, selecciona la linea e introduce 60. Ejecuta IAAPLICAR.
+En Propiedades, comprueba que la longitud pasa de 120 a 60 y el inicio sigue en (0,0).
+Para detener el puente pulsa Ctrl+C en su consola.

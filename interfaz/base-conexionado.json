@@ -1,0 +1,157 @@
+[
+  {
+    "titulo": "Arranque directo de motor",
+    "fuente": "TeSys T, DOCA0128, esquemas IEC",
+    "claves": [
+      "arranque directo",
+      "dol",
+      "motor directo"
+    ],
+    "evidencia": "El ejemplo reúne potencia y control. Identificar el alimentador y el motor en potencia y seguir por separado la orden de marcha y el contactor en control.",
+    "url": "https://productinfo.se.com/tesys_t_user_guides/doca0128-tesys-t-ltmr-motor-management-controller-installation-guide/English/Tesys_T%20LTMR%20Installation%20Guide.xml/%24/CHP_IECFormatWiringDiagrams_53457272_T001005748"
+  },
+  {
+    "titulo": "Inversión de giro",
+    "fuente": "TeSys T LTMR, modo inversor",
+    "claves": [
+      "inversion de giro",
+      "inversor",
+      "adelante y atras",
+      "reversa",
+      "km1",
+      "km2"
+    ],
+    "evidencia": "En el mando por impulsos hay órdenes de avance y retroceso. KM1 y KM2 identifican contactores; comprobar en qué circuito aparece cada contacto auxiliar.",
+    "url": "https://productinfo.se.com/tesys_t_user_guides/doca0128-tesys-t-ltmr-motor-management-controller-installation-guide/English/Tesys_T%20LTMR%20Installation%20Guide.xml/%24/TPC_ReverserModeWiringDiagrams_53457272_T001005760"
+  },
+  {
+    "titulo": "Motor estrella-triángulo reversible",
+    "fuente": "TeSys island, DOCA0270, Motor Y/D Two Directions",
+    "claves": [
+      "estrella triangulo",
+      "estrella delta",
+      "arranque yd"
+    ],
+    "evidencia": "El esquema distingue enlaces de inversión, conexión en estrella y en triángulo, y enclavamiento mecánico. Este último representa una relación mecánica.",
+    "url": "https://productinfo.se.com/tesys_island_system_installation_operation_guide/tesys-island-system-installation-and-operation-guide/English/DOCA0270_TeSys%20island_System%2C%20Installation%2C%20and%20Operation%20Guide.xml/%24/MotorYDTwoDirections-3ABD9EBD"
+  },
+  {
+    "titulo": "Mando digital de variador",
+    "fuente": "PowerFlex 525, 520-PC001, Control I/O",
+    "claves": [
+      "powerflex",
+      "variador",
+      "mando a tres hilos",
+      "marcha paro"
+    ],
+    "evidencia": "En el ejemplo a tres hilos, la orden momentánea de marcha entra por 02. El modo configurado determina cómo interpretar el mismo borne.",
+    "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/pc/520-pc001_-en-p.pdf"
+  },
+  {
+    "titulo": "Señal analógica al variador",
+    "fuente": "PowerFlex 525, 520-UM001, cap. 1",
+    "claves": [
+      "powerflex",
+      "variador",
+      "4 20 ma",
+      "4 20ma",
+      "analogica"
+    ],
+    "evidencia": "El esquema identifica 15 como entrada de corriente 4–20 mA, 14 como común analógico y 13 como entrada de tensión. Para rastrear el lazo completo falta identificar el emisor y su alimentación.",
+    "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/520-um001_-en-e.pdf"
+  },
+  {
+    "titulo": "Temperatura por RTD",
+    "fuente": "SIMATIC ET 200SP, 6ES7134-6JD00-0CA1, §4.1",
+    "claves": [
+      "rtd",
+      "pt100",
+      "termorresistencia",
+      "sensor de temperatura"
+    ],
+    "evidencia": "La figura distingue RTD de dos, tres y cuatro hilos. Registrar canal, tipo de sensor y número de conductores antes de comparar los extremos.",
+    "url": "https://cache.industry.siemens.com/dl/files/600/59753600/att_71720/v1/et200sp_ai_4xrtd_tc_2_3_4_wire_hf_manual_es-ES_es-ES.pdf"
+  },
+  {
+    "titulo": "Termopar a entrada analógica",
+    "fuente": "SIMATIC ET 200SP, 6ES7134-6JD00-0CA1, §4.1",
+    "claves": [
+      "termopar",
+      "termocupla"
+    ],
+    "evidencia": "La misma sección incluye el caso del termopar de dos hilos. Conservar polaridad y canal al relacionar el sensor de campo con el módulo.",
+    "url": "https://cache.industry.siemens.com/dl/files/600/59753600/att_71720/v1/et200sp_ai_4xrtd_tc_2_3_4_wire_hf_manual_es-ES_es-ES.pdf"
+  },
+  {
+    "titulo": "Bornera de doble nivel",
+    "fuente": "Phoenix Contact PTTB 2,5-L/N, ref. 3210994",
+    "claves": [
+      "bornera",
+      "bornero",
+      "doble nivel",
+      "pttb"
+    ],
+    "evidencia": "Esta variante tiene dos conexiones por nivel. Para documentar continuidad hace falta distinguir nivel, posición y puentes instalados.",
+    "url": "https://www.phoenixcontact.com/en-us/products/multi-level-terminal-block-pttb-25-ln-3210994"
+  },
+  {
+    "titulo": "Módulo de contacto de incendio",
+    "fuente": "Siemens XTRI-S/D/R, A6V101055479, Introduction",
+    "claves": [
+      "xtri",
+      "contacto seco",
+      "modulo de incendio"
+    ],
+    "evidencia": "La familia permite supervisar contactos. La variante XTRI-R incorpora además un relé conmutado. Identificar por separado la entrada supervisada y la salida de relé.",
+    "url": "https://sid.siemens.com/r/A6V101055479/32659825931___en-US_32659815947?contentId=NIbPczH1pOk5L9H0wAqq0w"
+  },
+  {
+    "titulo": "Supervisión de fin de línea",
+    "fuente": "Siemens XTRI, A6V101055479, Wiring Switches and EOL",
+    "claves": [
+      "xtri",
+      "fin de linea",
+      "eol",
+      "idc"
+    ],
+    "evidencia": "El esquema muestra cómo se relacionan contactos supervisados y fin de línea. La variante y el diagrama seleccionado determinan la interpretación.",
+    "url": "https://sid.siemens.com/r/A6V101055479/32659825931___en-US_32659818251?contentId=ZlkVMCThMwxMlsIxb8y_1Q"
+  },
+  {
+    "titulo": "Circuitos NAC clase A y B",
+    "fuente": "Siemens PAD-5, A6V101030358, NAC Circuits",
+    "claves": [
+      "nac",
+      "pad 5",
+      "clase a",
+      "clase b",
+      "sirenas"
+    ],
+    "evidencia": "En la placa PAD-5-MB los circuitos X300 y X400 admiten cuatro NAC clase B o dos clase A según configuración. Revisar clase y par de salida del circuito consultado.",
+    "url": "https://sid.siemens.com/r/A6V101030358/32275339787___en-US_32251899147?contentId=~geUTZTsIiA_jICdHjbkEQ"
+  },
+  {
+    "titulo": "NAC clase B, polaridad",
+    "fuente": "Siemens PAD-5, A6V101030358, Wiring the NAC circuits – Class B",
+    "claves": [
+      "nac",
+      "pad 5",
+      "clase b",
+      "polaridad nac"
+    ],
+    "evidencia": "El esquema de NAC1 y NAC2 identifica la alimentación polarizada de los dispositivos. Mantener el identificador del circuito al comparar hojas.",
+    "url": "https://sid.siemens.com/r/A6V101030358/32275339787___en-US_32251996811?contentId=uF3j7TOtEL1nDUHIMd65aQ"
+  },
+  {
+    "titulo": "Red serie de control",
+    "fuente": "Modbus Organization, Modbus over Serial Line V1.0, topología RS485",
+    "claves": [
+      "modbus",
+      "rs485",
+      "rs 485",
+      "bus serie"
+    ],
+    "evidencia": "La guía ilustra un troncal sin repetidor, nodos y terminaciones en ambos extremos. Registrar segmento y derivaciones para reconstruir la red.",
+    "url": "https://www.modbus.org/docs/Modbus_over_serial_line_V1.pdf"
+  }
+]

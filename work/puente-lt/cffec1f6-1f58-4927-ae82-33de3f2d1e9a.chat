@@ -1,0 +1,22 @@
+﻿[
+    {
+        "content":  "¿Qué cambió aquí?",
+        "role":  "user"
+    },
+    {
+        "content":  "¿Qué cambió aquí?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "¿En qué planos aparece SE031-AIM2-003-IDC1?",
+        "role":  "user"
+    },
+    {
+        "content":  "Consulta documental: SE031-AIM2-003-IDC1\r\nTRZ-J-5001_AB_ACTUALIZADO [984269] SE031-AIM2-003-IDC1\r\n004 IDC1 -\u003e SE031-AIM2-003-IDC1\r\nResumen de Qwen: Antes del cambio: 004 IDC1  \nAhora: SE031-AIM2-003-IDC1\r\nGuardado: C:\\IA-CAD\\PROEYCTOS\\Historial-consultas\\consulta-e2cbe168-e4e6-4a75-b32e-1d818d2b575f.json",
+        "role":  "assistant"
+    },
+    {
+        "content":  "\tEXIT",
+        "role":  "user"
+    }
+]

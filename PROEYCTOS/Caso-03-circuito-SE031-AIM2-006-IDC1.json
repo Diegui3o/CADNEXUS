@@ -1,0 +1,27 @@
+{
+  "circuito": "SE031-AIM2-006-IDC1",
+  "principal": {
+    "segunda_mencion": "9842CB",
+    "rotulo": "SE031-AIM2-006-IDC1 / EMD-001",
+    "archivo": "TRZ-J-5001_AB_ACTUALIZADO.dwg",
+    "handle": "9842B1"
+  },
+  "diagrama": {
+    "codigo_en_membrete": "TRZ-J-7002",
+    "handle_codigo": "9790B4",
+    "archivo": "TRZ-J-2001_AB.dwg",
+    "handle_circuito": "978D74"
+  },
+  "vista": {
+    "archivo": "160-25327-SE031.dwg",
+    "nota_normativa": "NFPA 72 diseno; NFPA 170 simbologia",
+    "codigo_compartido": "160-25327-SE031-DWG-M-001_SDECI_A",
+    "handle_nota": "C2EAED"
+  },
+  "pendientes": [
+    "Identificar fisicamente el dispositivo en la vista",
+    "Verificar bornes y recorrido de canalizacion",
+    "Confirmar prefijo completo de EMD-001"
+  ],
+  "estado": "Correspondencia documental parcial"
+}

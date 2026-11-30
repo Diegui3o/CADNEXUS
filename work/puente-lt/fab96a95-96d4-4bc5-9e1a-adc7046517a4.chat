@@ -1,0 +1,22 @@
+﻿[
+    {
+        "content":  "hola",
+        "role":  "user"
+    },
+    {
+        "content":  "Hola, ¿en qué puedo ayudarte hoy?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "dame un chiste",
+        "role":  "user"
+    },
+    {
+        "content":  "¡Claro! ¿Qué es lo que tiene dos patas y dos ojos pero no puede caminar?  \n**Una foto.** 😄",
+        "role":  "assistant"
+    },
+    {
+        "content":  "sabes de fpa?",
+        "role":  "user"
+    }
+]

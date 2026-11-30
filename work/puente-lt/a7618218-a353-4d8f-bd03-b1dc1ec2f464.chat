@@ -1,0 +1,14 @@
+﻿[
+    {
+        "content":  "hola",
+        "role":  "user"
+    },
+    {
+        "content":  "Hola, ¿en qué puedo ayudarte hoy?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "dame un chiste",
+        "role":  "user"
+    }
+]

@@ -1,0 +1,27 @@
+{
+  "plano": "TRZ-J-5001",
+  "archivos": [
+    {
+      "Path": "C:\\IA-CAD\\PROEYCTOS\\TRZ-J-5001_AB_ACTUALIZADO.dwg",
+      "Hash": "989258D434D09303A745F3BADF974283F615584E8399084AD1D733DA7DFDAD95"
+    },
+    {
+      "Path": "C:\\IA-CAD\\PROEYCTOS\\TRZ-J-5001_AB_ANTIGUO.dwg",
+      "Hash": "110F104C7B0A041569133CB0F52666180A1388238BFCA5F6B01D283D35532FA1"
+    }
+  ],
+  "antiguo": {
+    "bloque": "Membrete_MMG A1",
+    "atributo": "CÓDIGO_PLANO",
+    "valor": "TRZ-J-5001"
+  },
+  "actualizado": {
+    "otro_handle": "985C5D",
+    "handle": "985C3A",
+    "tipo": "MTEXT",
+    "otro_texto": "COMPAÑIA MINERA ANTAMINA",
+    "texto": "160-25327-SE031-DWG-M-001_SDECI_A",
+    "capa": "FORMAT"
+  },
+  "estado": "Observaciones verificadas. Pendiente confirmar que cambio desea repetir el usuario."
+}

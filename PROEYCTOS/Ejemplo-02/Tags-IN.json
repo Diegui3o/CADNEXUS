@@ -1,0 +1,312 @@
+[
+  {
+    "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN2004_R0.dwg",
+    "sha256": "adce45da27bbaff0fced7308f17be5f5754ade64ed26b8a55747b3a80bfd3d9b",
+    "entidades": [
+      {
+        "tag": "3210-IO1-ER1-001",
+        "id": "3F6AB",
+        "capa": "X-STIT"
+      },
+      {
+        "tag": "3210-IO1-ER1-014",
+        "id": "41A46",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-IO1-ER1-015",
+        "id": "41A4F",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-REL-ER1-034",
+        "id": "41A5F",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-REL-ER1-035",
+        "id": "41A60",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41A82",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-004-TF01",
+        "id": "41A87",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41A9B",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-004-TF02",
+        "id": "41AA0",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-IO1-ER1-016",
+        "id": "41AAE",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-REL-ER1-036",
+        "id": "41AB7",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41AD4",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-004-TF03",
+        "id": "41AD9",
+        "capa": "0"
+      }
+    ]
+  },
+  {
+    "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN5002_RAB.dwg",
+    "sha256": "400eaf97cc0acfe037e2505b23ff36db46d03e74a2ca80250b374a4836488817",
+    "entidades": [
+      {
+        "tag": "3210-IO1-ER1-002",
+        "id": "42156",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-SG-003",
+        "id": "421A9",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-IO1-ER1-003",
+        "id": "421B2",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-REL-ER1-021",
+        "id": "4224A",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-REL-ER1-022",
+        "id": "42296",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-003",
+        "id": "4235A",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-IO1-ER1-001",
+        "id": "4238E",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-REL-ER1-023",
+        "id": "424D6",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-003",
+        "id": "42504",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-003",
+        "id": "42589",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-001-TF01",
+        "id": "4258C",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-003",
+        "id": "425A0",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-001-TF02",
+        "id": "425A3",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-003",
+        "id": "425B8",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-001-TF03",
+        "id": "425BD",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-IO1-ER1-003-IDC1",
+        "id": "43008",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-IO1-ER1-002-IDC1",
+        "id": "4300A",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-IO1-ER1-001-IDC1",
+        "id": "4300B",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-IO1-ER1-001-CRC1",
+        "id": "4300C",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-IO1-ER1-002-CRC1",
+        "id": "4300D",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-IO1-ER1-003-CRC1",
+        "id": "4300E",
+        "capa": "X-TEXT"
+      }
+    ]
+  },
+  {
+    "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN5006_RB.dwg",
+    "sha256": "08f6b0be9c10dec435e2f561f53dba14a919beec7cccd8925085b3f11088130f",
+    "entidades": [
+      {
+        "tag": "3210-IO1-ER1-015",
+        "id": "41854",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "418A7",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-IO1-ER1-016",
+        "id": "418B0",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-REL-ER1-034",
+        "id": "41948",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-REL-ER1-035",
+        "id": "41994",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41A55",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-IO1-ER1-014",
+        "id": "41A83",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3210-REL-ER1-036",
+        "id": "41B60",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41B8E",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41C05",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-004-TF01",
+        "id": "41C08",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41C1C",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-004-TF02",
+        "id": "41C1F",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-SG-006",
+        "id": "41C34",
+        "capa": "0"
+      },
+      {
+        "tag": "3210-MI-004-TF03",
+        "id": "41C39",
+        "capa": "0"
+      }
+    ]
+  },
+  {
+    "archivo": "QLL-ENG-5EX-240005-342-DR-3220-IN2002_R0.dwg",
+    "sha256": "5ef6080db13c975b823e42a1342505be402a4e697b04d0ee6c3b0f0bbf478dc8",
+    "entidades": [
+      {
+        "tag": "3210-IO1-ER1-001",
+        "id": "3F6AB",
+        "capa": "X-STIT"
+      },
+      {
+        "tag": "3220-IO1-ECP-001",
+        "id": "3FA06",
+        "capa": "0"
+      },
+      {
+        "tag": "3220-REL-ECP-005",
+        "id": "3FA0E",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3220-IO1-ECP-002",
+        "id": "41367",
+        "capa": "0"
+      },
+      {
+        "tag": "3220-REL-ECP-006",
+        "id": "4136F",
+        "capa": "X-TEXT"
+      },
+      {
+        "tag": "3220-SG-001",
+        "id": "4138A",
+        "capa": "0"
+      }
+    ]
+  },
+  {
+    "archivo": "QLL-ENG-5EX-240005-342-DR-3220-IN5005_RAB.dwg",
+    "sha256": "ee4d969b0cc6b119ad730b18392efa2f473b929067fa63384d1b7b2aecfe2c95",
+    "entidades": [
+      {
+        "tag": "3220-SG-001",
+        "id": "48372",
+        "capa": "0"
+      }
+    ]
+  }
+]

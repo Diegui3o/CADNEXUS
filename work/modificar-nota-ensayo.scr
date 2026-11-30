@@ -1,0 +1,4 @@
+(setq e (handent "C2EAED") d (entget e))
+(entmod (subst (cons 1 "ENSAYO LOCAL - NFPA 170 - ejemplo de cambio guardado") (assoc 1 d) d))
+_.QSAVE
+_.QUIT

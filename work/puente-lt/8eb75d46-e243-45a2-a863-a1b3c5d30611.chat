@@ -1,0 +1,14 @@
+﻿[
+    {
+        "content":  "¿Qué cambió aquí?",
+        "role":  "user"
+    },
+    {
+        "content":  "¿Qué cambió aquí?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "¿En qué planos aparece SE031-AIM2-003-IDC1?",
+        "role":  "user"
+    }
+]

@@ -1,0 +1,52 @@
+﻿[
+    {
+        "archivo":  "TRZ-J-5001_AB_ANTIGUO.dwg",
+        "sha256":  "110f104c7b0a041569133cb0f52666180a1388238bfca5f6b01d283d35532fa1",
+        "notas":  [
+
+                  ]
+    },
+    {
+        "archivo":  "TRZ-J-2001_AB.dwg",
+        "sha256":  "1a6f13c9cadfd703940a8e8a85290742097d0d5315aeaeaa888a5e430d03ee87",
+        "notas":  [
+
+                  ]
+    },
+    {
+        "archivo":  "TRZ-J-5001_AB_ACTUALIZADO.dwg",
+        "sha256":  "989258d434d09303a745f3badf974283f615584e8399084ad1d733da7dfdad95",
+        "notas":  [
+
+                  ]
+    },
+    {
+        "archivo":  "160-25327-SE031.dwg",
+        "sha256":  "81b8eb61e24e4e27a07286b8de982dc0db0b92217e2b479367152becef4d87a8",
+        "notas":  [
+                      {
+                          "id":  "C2EAED",
+                          "capa":  "X-TEXT",
+                          "texto":  "\\pxql,t3;1-.^IEL PRESENTE DISEÑO ESTÁ REALIZADO SIGUIENDO LAS RECOMENDACIONES DE LA NORMA NFPA72 \"CÓDIGO NACIONAL DE ALARMAS Y SEÑALIZACIÓN\". 2-.^ILA SIMBOLOGÍA UTILIZADA ESTÁ BASADA EN LA NORMA NFPA 170 \"SÍMBOLOS DE SEGURIDAD CONTRA EL FUEGO\".",
+                          "normas":  [
+                                         "NFPA 72",
+                                         "NFPA 170"
+                                     ]
+                      }
+                  ]
+    },
+    {
+        "archivo":  "Ensayo-Notas-LT.dwg",
+        "sha256":  "A9FC15EF8DF4968E21404CA1FD45031936B7D35A30F6D1E942F7BB58AA98C570",
+        "notas":  [
+                      {
+                          "id":  "C2EAED",
+                          "capa":  "X-TEXT",
+                          "texto":  "ENSAYO LOCAL - NFPA 170 - ejemplo de cambio guardado",
+                          "normas":  [
+                                         "NFPA 170"
+                                     ]
+                      }
+                  ]
+    }
+]

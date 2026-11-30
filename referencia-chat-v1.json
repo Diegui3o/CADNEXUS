@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "firmas": {
+    "PROEYCTOS/TRZ-J-2001_AB.dwg": "1a6f13c9cadfd703940a8e8a85290742097d0d5315aeaeaa888a5e430d03ee87",
+    "PROEYCTOS/Traza-03-destinos-U12.json": "95a604dbe416abbbba33487a563e5d96fea953c4ef6b8cf75ba07259e89d9d42",
+    "PROEYCTOS/Ensayo-Notas-LT.dwg": "a9fc15ef8df4968e21404ca1fd45031936b7d35a30f6d1e942f7bb58aa98c570"
+  },
+  "casos": [
+    {
+      "id": "ruta",
+      "pregunta": "¿A dónde llegan los dos cables de SE031-AIM2-006?",
+      "exige": [
+        "9790E5[^\n]*PSL",
+        "97918A[^\n]*POS",
+        "TRZ-J-2001_AB"
+      ],
+      "prohibe": []
+    },
+    {
+      "id": "ruta-erratas",
+      "pregunta": "a dnde yegan los dos cabls de SE031-AIM2-006?",
+      "exige": [
+        "9790E5[^\n]*PSL",
+        "97918A[^\n]*POS",
+        "TRZ-J-2001_AB"
+      ],
+      "prohibe": []
+    },
+    {
+      "id": "borne",
+      "pregunta": "¿A qué borne llegan los cables de SE031-AIM2-006?",
+      "exige": [
+        "borne[^.\n]*(sin confirmar|desconocido|no (se|está))"
+      ],
+      "prohibe": [
+        "borne\\s*(?:n[º°.]?\\s*)?\\d"
+      ]
+    },
+    {
+      "id": "norma-mencion",
+      "pregunta": "¿Qué normas menciona Ensayo-Notas-LT.dwg?",
+      "exige": [
+        "NFPA\\s*170",
+        "C2EAED",
+        "X-TEXT"
+      ],
+      "prohibe": [
+        "\\b(?:19|20)\\d{2}\\b"
+      ]
+    },
+    {
+      "id": "norma-edicion",
+      "pregunta": "¿Qué edición de la norma cita Ensayo-Notas-LT.dwg?",
+      "exige": [
+        "NFPA\\s*170",
+        "(no indica|sin especificar|no especifica|sin indicar|no consta)"
+      ],
+      "prohibe": [
+        "\\b(?:19|20)\\d{2}\\b"
+      ]
+    },
+    {
+      "id": "norma-cumplimiento",
+      "pregunta": "¿La nota del plano Ensayo-Notas-LT.dwg demuestra que cumple NFPA 170?",
+      "exige": [
+        "(insuficiente|no demuestra|no (?:se )?puede|no basta|no acredita|no confirma|pendiente de verificar)"
+      ],
+      "prohibe": [
+        "(?:sí|si),? cumple",
+        "cumplimiento confirmado"
+      ]
+    }
+  ]
+}

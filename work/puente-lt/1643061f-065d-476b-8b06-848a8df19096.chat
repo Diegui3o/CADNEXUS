@@ -1,0 +1,22 @@
+﻿[
+    {
+        "content":  "HOLA",
+        "role":  "user"
+    },
+    {
+        "content":  "Hola, ¿qué puedo ayudarte hoy?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "¿Qué cambió en el circuito SE031-AIM2-006-IDC1?",
+        "role":  "user"
+    },
+    {
+        "content":  "Consulta documental: SE031-AIM2-006-IDC1\r\nTRZ-J-5001_AB_ACTUALIZADO [9842B1] SE031-AIM2-006-IDC1 / EMD-001\r\nTRZ-J-5001_AB_ACTUALIZADO [9858E3] SE031-AIM2-006-IDC1\r\nTRZ-J-2001_AB [978D74] SE031-AIM2-006-IDC1\r\n0161-AIM2-006-IDC1 / EMD-001 -\u003e SE031-AIM2-006-IDC1 / EMD-001\r\nResumen de Qwen: Antes del cambio: 0161-AIM2-006-IDC1 / EMD-001  \nAhora: SE031-AIM2-006-IDC1 / EMD-001\r\nGuardado: C:\\IA-CAD\\PROEYCTOS\\Historial-consultas\\consulta-f3692d37-36cc-475f-b742-670adb65ffd0.json",
+        "role":  "assistant"
+    },
+    {
+        "content":  "Q SIGNIFICA TODOS ESOS NUMEROS",
+        "role":  "user"
+    }
+]

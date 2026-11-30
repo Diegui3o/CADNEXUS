@@ -1,0 +1,38 @@
+﻿[
+    {
+        "content":  "HOLA",
+        "role":  "user"
+    },
+    {
+        "content":  "Hola, ¿qué puedo ayudarte hoy?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "¿Qué cambió en el circuito SE031-AIM2-006-IDC1?",
+        "role":  "user"
+    },
+    {
+        "content":  "Consulta documental: SE031-AIM2-006-IDC1\r\nTRZ-J-5001_AB_ACTUALIZADO [9842B1] SE031-AIM2-006-IDC1 / EMD-001\r\nTRZ-J-5001_AB_ACTUALIZADO [9858E3] SE031-AIM2-006-IDC1\r\nTRZ-J-2001_AB [978D74] SE031-AIM2-006-IDC1\r\n0161-AIM2-006-IDC1 / EMD-001 -\u003e SE031-AIM2-006-IDC1 / EMD-001\r\nResumen de Qwen: Antes del cambio: 0161-AIM2-006-IDC1 / EMD-001  \nAhora: SE031-AIM2-006-IDC1 / EMD-001\r\nGuardado: C:\\IA-CAD\\PROEYCTOS\\Historial-consultas\\consulta-f3692d37-36cc-475f-b742-670adb65ffd0.json",
+        "role":  "assistant"
+    },
+    {
+        "content":  "Q SIGNIFICA TODOS ESOS NUMEROS",
+        "role":  "user"
+    },
+    {
+        "content":  "Q significa \"Consulta de historial\" en el contexto de la base de datos. Los números después de Q son identificadores únicos de las consultas.",
+        "role":  "assistant"
+    },
+    {
+        "content":  "CUANTO ES 1 AS 12",
+        "role":  "user"
+    },
+    {
+        "content":  "La expresión \"1 AS 12\" no tiene un significado claro en el contexto de la matemática o la lógica. Si te refieres a una operación específica, podría ser:\n\n- **1 AS 12** en algún lenguaje o sistema específico (como un código, una clave, etc.).\n- **1 AS 12** en un contexto de programación o lógica (como una condición o una operación).\n\nSi puedes proporcionar más contexto, estaré encantado de ayudarte mejor.",
+        "role":  "assistant"
+    },
+    {
+        "content":  "Y MAS?",
+        "role":  "user"
+    }
+]

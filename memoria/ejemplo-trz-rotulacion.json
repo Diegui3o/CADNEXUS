@@ -1,0 +1,32 @@
+{
+  "proyecto": "TRZ",
+  "plano": "TRZ-J-2001_AB_ACTUALIZADO.dwg",
+  "autor": "Codex",
+  "estado": "Edición verificada en copia local; criterio técnico pendiente de validación humana",
+  "evidencia": "En el 2001 los atributos de los módulos 007 y 008 dicen AIM2. El 2001 anterior y ambas hojas 5001 también usan AIM2.",
+  "criterio": "Proponer corregir la transposición solo si el atributo del equipo y otras referencias del proyecto coinciden. Conservar módulo y canal.",
+  "limite": "El IDC2 repetido en el 5001 requiere verificar el cableado. Este ejemplo no permite renumerarlo.",
+  "cambios": [
+    {
+      "entidad": "9792EE",
+      "antes": "SE031-AMI2-007-IDC2",
+      "despues": "SE031-AIM2-007-IDC2"
+    },
+    {
+      "entidad": "9792EF",
+      "antes": "SE031-AMI2-007-IDC1",
+      "despues": "SE031-AIM2-007-IDC1"
+    },
+    {
+      "entidad": "979318",
+      "antes": "SE031-AMI2-008-IDC2",
+      "despues": "SE031-AIM2-008-IDC2"
+    },
+    {
+      "entidad": "979319",
+      "antes": "SE031-AMI2-008-IDC1",
+      "despues": "SE031-AIM2-008-IDC1"
+    }
+  ],
+  "sha256Copia": "5C43BA54F5094B2CA65BE53719C73B705792D6D8F37609CEC0D418FB978C9F97"
+}

@@ -1,0 +1,28 @@
+﻿[
+    {
+        "archivo":  "TRZ-J-5001_AB_ACTUALIZADO",
+        "evidencia":  {
+                          "codigo":  "160-25327-SE031-DWG-M-001_SDECI_A",
+                          "bloque":  "MCND",
+                          "campo":  "MTEXT",
+                          "capa":  "FORMAT",
+                          "id":  "985C3A"
+                      },
+        "respuestaQwen":  "{\n  \"bloque\": \"MCND\",\n  \"codigo\": \"160-25327-SE031-DWG-M-001_SDECI_A\"\n}",
+        "coincidenciaVerificada":  false,
+        "aprobado":  true
+    },
+    {
+        "archivo":  "TRZ-J-5001_AB_ANTIGUO",
+        "evidencia":  {
+                          "codigo":  "TRZ-J-5001",
+                          "bloque":  "Membrete_MMG A1",
+                          "campo":  "CÓDIGO_PLANO",
+                          "capa":  "G-MEMBRETE",
+                          "id":  "984626"
+                      },
+        "respuestaQwen":  "{\n  \"bloque\": \"Membrete_MMG A1\",\n  \"codigo\": \"TRZ-J-5001\"\n}",
+        "coincidenciaVerificada":  true,
+        "aprobado":  true
+    }
+]

@@ -53,3 +53,24 @@ Piloto-Firmas/referencias.npz
 
 # Archivos de diagnóstico
 DIAGNOSTICO/
+
+# Datos privados y sesiones locales
+interfaz/data/
+**/Cookies
+**/Local Storage/
+**/Session Storage/
+.env
+.env.*
+!.env.example
+
+# Entornos y archivos temporales
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+# Modelos locales de IA
+*.gguf
+
+# Instaladores locales
+/interfaz/Cherry-Studio-*.exe

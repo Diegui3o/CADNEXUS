@@ -1,0 +1,30 @@
+﻿[
+    {
+        "content":  "hola",
+        "role":  "user"
+    },
+    {
+        "content":  "Hola, ¿en qué puedo ayudarte hoy?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "dame un chiste",
+        "role":  "user"
+    },
+    {
+        "content":  "¡Claro! ¿Qué es lo que tiene dos patas y dos ojos pero no puede caminar?  \n**Una foto.** 😄",
+        "role":  "assistant"
+    },
+    {
+        "content":  "sabes de fpa?",
+        "role":  "user"
+    },
+    {
+        "content":  "Sí, sé de la **FPA** (Fuerza de Presión de Arco), que es un concepto utilizado en la ingeniería y la arquitectura, especialmente en el diseño de estructuras con arcos. La FPA se refiere a la **presión que ejerce un arco sobre su propio peso**, y es un factor importante para calcular la estabilidad y la resistencia de un arco en un diseño estructural.\n\nSi te refieres a algo específico, por favor dime más detalles, y estaré encantado de ayudarte.",
+        "role":  "assistant"
+    },
+    {
+        "content":  "y sabes de sistema contra incendios?",
+        "role":  "user"
+    }
+]

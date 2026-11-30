@@ -1,0 +1,44 @@
+[
+  {
+    "tema": "norma-pe",
+    "fuente": "MINEM, Perú, Reglamento de Seguridad y Salud Ocupacional en Minería, compilación 2026, art. 360",
+    "evidencia": "Para instalaciones eléctricas en minería peruana el artículo remite al Código Nacional de Electricidad, a Uso de la Electricidad en Minas y al reglamento de seguridad en el trabajo con electricidad. También intervienen los procedimientos del titular. Este artículo no fija el largo ni el ancho de la sala.",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/6437172/5631689-rsso-reglamento-2026.pdf?v=1774646092"
+  },
+  {
+    "tema": "norma-pe",
+    "fuente": "MINEM, Perú, Código Nacional de Electricidad – Utilización, 020-308 (1) y (2)",
+    "evidencia": "Para los equipos contemplados, la subregla (1) establece 1 m de espacio de trabajo con piso no deslizante. La excepción posterior depende de que allí no se requiera trabajo, no haya partes reemplazables y las conexiones sean accesibles desde otros lados. Para equipos extraíbles se considera además la envolvente de operación según (2). Verificar toda la regla, la tensión, las demás reglas aplicables y la configuración del proyecto antes de dimensionar.",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/898623/C%C3%B3digo_Nacional_de_Electricidad__Utilizaci%C3%B3n_.pdf"
+  },
+  {
+    "tema": "montaje-masterclad",
+    "fuente": "Schneider Electric, Masterclad interior, boletín 6055-30 rev. 04, Installation / Foundation",
+    "evidencia": "Para el montaje descrito el fabricante pide una franja frontal nivelada de 7 ft (2,1 m en el boletín) para el carro y la maniobra del interruptor. Consultar el plano del pedido y la configuración exacta. Esta medida corresponde al equipo del boletín.",
+    "url": "https://www.se.com/us/en/download/document/6055-30/"
+  },
+  {
+    "tema": "sala",
+    "fuente": "ABB MineOptimize, E-houses para minería",
+    "evidencia": "Una sala modular puede alojar celdas, variadores y tableros de control. La selección depende del proyecto.",
+    "url": "https://new.abb.com/mining/mineoptimize/systems-solutions/mining-electrification/e-house"
+  },
+  {
+    "tema": "sala",
+    "fuente": "APT, ALN 567 rev. 03, pág. 6, TOP VIEW",
+    "evidencia": "Ejemplo en planta con gabinetes agrupados, accesos y cotas en pulgadas. Se puede estudiar la distribución sin adoptar sus dimensiones para otra sala.",
+    "url": "https://www.apt-power.com/wp-content/uploads/PwrHouse-Low-Medium-Voltage-Electrical-E-House-Walk-In-Switchgear-Integrated-Assembly-Enclosure-APT-Power-ALN567.pdf#page=6"
+  },
+  {
+    "tema": "tablero",
+    "fuente": "Schneider Electric, Masterclad, 6055-30 rev. 04, sección Description",
+    "evidencia": "En esta familia de celdas se distinguen el frente de control secundario y los compartimentos de interruptor, barras y cables. El detalle del frente puede incluir instrumentos, relés y borneras.",
+    "url": "https://www.se.com/us/en/download/document/6055-30/"
+  },
+  {
+    "tema": "rele",
+    "fuente": "Schweitzer Engineering Laboratories, ficha SEL-751, figura 36",
+    "evidencia": "Ejemplo de vista frontal de un relé de protección de alimentador con pantalla, teclas e indicadores. Para definir bornes o perforaciones hace falta el dibujo de la variante seleccionada.",
+    "url": "https://selinc.com/api/download/10734?id=10734any"
+  }
+]

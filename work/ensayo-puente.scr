@@ -1,0 +1,4 @@
+(load "C:/IA-CAD/ia-longitud.lsp")
+(if (member "IACAD-PEDIR" (atoms-family 1)) (princ "IACAD_CARGADO"))
+_.QUIT
+_N

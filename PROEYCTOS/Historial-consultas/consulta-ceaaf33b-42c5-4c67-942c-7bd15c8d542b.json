@@ -1,0 +1,38 @@
+﻿{
+    "fechaUtc":  "2026-11-25T22:37:43.2624496Z",
+    "tag":  "SE031-AIM2-003-IDC1",
+    "fuentes":  [
+                    {
+                        "archivo":  "TRZ-J-5001_AB_ANTIGUO.dwg",
+                        "sha256":  "110f104c7b0a041569133cb0f52666180a1388238bfca5f6b01d283d35532fa1"
+                    },
+                    {
+                        "archivo":  "TRZ-J-5001_AB_ACTUALIZADO.dwg",
+                        "sha256":  "989258d434d09303a745f3badf974283f615584e8399084ad1d733da7dfdad95"
+                    },
+                    {
+                        "archivo":  "TRZ-J-2001_AB.dwg",
+                        "sha256":  "1a6f13c9cadfd703940a8e8a85290742097d0d5315aeaeaa888a5e430d03ee87"
+                    },
+                    {
+                        "archivo":  "160-25327-SE031.dwg",
+                        "sha256":  "81b8eb61e24e4e27a07286b8de982dc0db0b92217e2b479367152becef4d87a8"
+                    }
+                ],
+    "evidencias":  [
+                       {
+                           "archivo":  "TRZ-J-5001_AB_ACTUALIZADO",
+                           "id":  "984269",
+                           "capa":  "X-TEXT",
+                           "texto":  "SE031-AIM2-003-IDC1"
+                       }
+                   ],
+    "cambios":  [
+                    {
+                        "id":  "984269",
+                        "antes":  "004 IDC1",
+                        "despues":  "SE031-AIM2-003-IDC1"
+                    }
+                ],
+    "resumenModelo":  "Antes: 004 IDC1; ahora: SE031-AIM2-003-IDC1"
+}

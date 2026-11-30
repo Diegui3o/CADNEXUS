@@ -1,0 +1,166 @@
+[
+  {
+    "titulo": "Índice y control de emisión",
+    "claves": [
+      "indice",
+      "portada",
+      "caratula",
+      "cajetin",
+      "revision documental"
+    ],
+    "ref": "00-G000 y 00-G001, expediente emitido para licitación",
+    "uso": "Ordenar por disciplina y hoja; cotejar código, título, revisión y estado del cajetín con el índice. Distinguir licitación, construcción y conforme a obra.",
+    "url": "https://maconwater.org/wp-content/uploads/2024/07/Drawings-Issued-for-Bid.pdf"
+  },
+  {
+    "titulo": "Leyenda y simbología",
+    "claves": [
+      "simbologia",
+      "simbolos",
+      "leyenda",
+      "60617"
+    ],
+    "ref": "IEC 60617, base oficial de símbolos",
+    "uso": "Identificar función y referencia del símbolo, y declarar convenciones específicas en la leyenda. El catálogo completo requiere acceso autorizado.",
+    "url": "https://webstore.iec.ch/en/publication/2723"
+  },
+  {
+    "titulo": "Unifilar de potencia",
+    "claves": [
+      "unifilar",
+      "una linea",
+      "single line"
+    ],
+    "ref": "09-E601 a 09-E604, ejemplo de unifilares",
+    "uso": "Partir de la fuente y ordenar barras, alimentadores, protecciones y cargas. Vincular cada salida con el tag de destino y los datos eléctricos aprobados.",
+    "url": "https://maconwater.org/wp-content/uploads/2024/07/Drawings-Issued-for-Bid.pdf"
+  },
+  {
+    "titulo": "Planta de fuerza y canalizaciones",
+    "claves": [
+      "planta de fuerza",
+      "canalizaciones",
+      "bandejas",
+      "plano de fuerza"
+    ],
+    "ref": "09-E101, planta de fuerza; 09-E302, corte eléctrico",
+    "uso": "Ubicar equipos a escala y documentar recorridos en planta. Usar cortes para niveles, cruces y cambios de cota; relacionar con el unifilar por circuito.",
+    "url": "https://maconwater.org/wp-content/uploads/2024/07/Drawings-Issued-for-Bid.pdf"
+  },
+  {
+    "titulo": "Puesta a tierra",
+    "claves": [
+      "puesta a tierra",
+      "malla de tierra",
+      "aterramiento"
+    ],
+    "ref": "09-E102, planta y detalles de puesta a tierra",
+    "uso": "Mostrar puntos de conexión, conductores y referencias a detalles. Sustentar las dimensiones en el cálculo y en las condiciones del sitio.",
+    "url": "https://maconwater.org/wp-content/uploads/2024/07/Drawings-Issued-for-Bid.pdf"
+  },
+  {
+    "titulo": "Alumbrado",
+    "claves": [
+      "alumbrado",
+      "iluminacion",
+      "luminarias"
+    ],
+    "ref": "09-E103, planta de alumbrado",
+    "uso": "Identificar luminarias, circuitos y mando en planta; relacionar con cuadro de cargas y estudio de iluminación cuando aplique.",
+    "url": "https://maconwater.org/wp-content/uploads/2024/07/Drawings-Issued-for-Bid.pdf"
+  },
+  {
+    "titulo": "Control de motores",
+    "claves": [
+      "esquema de control",
+      "plano de control",
+      "mando de motor",
+      "arrancador suave"
+    ],
+    "ref": "Guía Edmonton, apéndice A, 03-E16 y 03-E17",
+    "uso": "Comparar esquemas de arranque de bomba. Seguir órdenes, contactos, permisos y realimentación; enlazar con la hoja de potencia mediante el tag del motor.",
+    "url": "https://www.edmonton.ca/sites/default/files/public-files/assets/PDF/Vol_3-04_Pump_Station_and_Forcemain_Design_Guidelines.pdf?cb=1638469810%3Fcb%3D1642063461"
+  },
+  {
+    "titulo": "Automatización y PLC",
+    "claves": [
+      "plano plc",
+      "entradas y salidas",
+      "esquema plc",
+      "tarjeta plc"
+    ],
+    "ref": "Guía Edmonton, 03-E14, 03-E15 y 03-E20",
+    "uso": "Relacionar el detalle del tablero, la posición de la tarjeta y su canal con la señal de campo; registrar el destino pendiente si falta una referencia.",
+    "url": "https://www.edmonton.ca/sites/default/files/public-files/assets/PDF/Vol_3-04_Pump_Station_and_Forcemain_Design_Guidelines.pdf?cb=1638469810%3Fcb%3D1642063461"
+  },
+  {
+    "titulo": "Elevación de tablero",
+    "claves": [
+      "elevacion",
+      "frente de tablero",
+      "disposicion de tablero"
+    ],
+    "ref": "09-E607, elevaciones de panel VFD",
+    "uso": "Representar la vista física de frente, con posiciones, identificación y cotas del fabricante. Enlazar cada dispositivo con su esquema.",
+    "url": "https://maconwater.org/wp-content/uploads/2024/07/Drawings-Issued-for-Bid.pdf"
+  },
+  {
+    "titulo": "Bornes y lista de cables",
+    "claves": [
+      "plano de bornes",
+      "borneras",
+      "lista de cables",
+      "planilla de cables"
+    ],
+    "ref": "EPLAN, Terminal-connection diagram y Cable-connection diagram",
+    "uso": "Organizar por equipo, regleta, borne, hilo y destino. Revisar la relación inversa destino-origen y la referencia de hoja en ambos extremos.",
+    "url": "https://www.eplan.help/en-US/Infoportal/Content/Plattform/2024/Content/htm/formgeneratorgui_k_auswertungstypen.htm"
+  },
+  {
+    "titulo": "Designaciones entre hojas",
+    "claves": [
+      "designaciones",
+      "referencia cruzada",
+      "tags entre hojas",
+      "81346"
+    ],
+    "ref": "IEC 81346-1:2022, alcance publicado",
+    "uso": "Mantener identificadores coherentes y documentar cómo se interpreta la estructura adoptada en el proyecto.",
+    "url": "https://webstore.iec.ch/en/publication/64021"
+  },
+  {
+    "titulo": "Presentación de esquemas",
+    "claves": [
+      "61082",
+      "documentacion electrotecnica"
+    ],
+    "ref": "IEC 61082-1:2014, alcance publicado",
+    "uso": "Referencia para presentar diagramas, dibujos y tablas electrotécnicas. Confirmar la edición y los requisitos acordados para el proyecto.",
+    "url": "https://webstore.iec.ch/en/publication/4469"
+  },
+  {
+    "titulo": "Expediente de edificaciones en Perú",
+    "claves": [
+      "em 010",
+      "expediente peru",
+      "normativa peruana",
+      "normas peruanas"
+    ],
+    "ref": "RNE EM.010, RM 083-2019-VIVIENDA, artículo 8",
+    "uso": "Para una instalación interior en edificación, revisar según alcance factibilidad cuando corresponda, memorias descriptiva y de cálculo, especificaciones y planos. En minería revisar también el marco sectorial y los requisitos del titular.",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/2366690/62%20EM.010%20INSTALACIONES%20EL%C3%89CTRICAS%20INTERIORES%20-%20RM%20N%C2%B0%20083-2019-VIVIENDA.pdf?v=1677250657"
+  },
+  {
+    "titulo": "Publicación del PDF final",
+    "claves": [
+      "pdf",
+      "ploteo",
+      "presentacion final",
+      "publicacion",
+      "entrega final"
+    ],
+    "ref": "AutoCAD LT, PUBLISH y configuraciones de página",
+    "uso": "Preparar los layouts, papel, escala de ventana y estilo de trazado. Ordenar hojas y publicar el PDF multipágina. Como revisión de entrega, abrir el PDF al tamaño previsto y comprobar textos, grosores, recortes, referencias y revisiones.",
+    "url": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-LT/files/GUID-7BCCDFDC-562F-43A4-83F2-CEAE10C0DA64.htm"
+  }
+]

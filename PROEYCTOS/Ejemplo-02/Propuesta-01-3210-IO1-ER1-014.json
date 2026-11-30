@@ -1,0 +1,21 @@
+{
+  "estado": "Pendiente de revision del dibujante",
+  "tag": "3210-IO1-ER1-014",
+  "alcance": "Entidades de texto de los cinco planos IN",
+  "evidencias": [
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN2004_R0.dwg",
+      "entidad": "41A46",
+      "capa": "0",
+      "x": "1171.695638393336",
+      "y": "480.2348688371924"
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN5006_RB.dwg",
+      "entidad": "41A83",
+      "capa": "X-TEXT",
+      "x": "1128.457119224844",
+      "y": "339.6813102231396"
+    }
+  ]
+}

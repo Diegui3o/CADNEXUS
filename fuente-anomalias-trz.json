@@ -1,0 +1,22 @@
+{
+  "archivos": [
+    {
+      "hash": "956d06a4deed6e866b1566f39c101fb6643319f8b9ce005594a65473858123ea",
+      "dxf": "C:\\Users\\Rafael\\Documents\\Codex\\2026-11-25\\mira\\work\\comparar-224f546d\\TRZ-J-2001_AB_ACTUALIZADO.dxf",
+      "original": "C:\\Users\\Rafael\\Documents\\Codex\\2026-11-25\\mira\\work\\comparar-224f546d\\TRZ-J-2001_AB_ACTUALIZADO.dwg",
+      "exportHash": "881c7e2a1ccaf9fa2a4d90b561496128f674250d9b494a7a33e810878c185638"
+    },
+    {
+      "hash": "87fad8ae5a5045b2361d763ecdadd056bf83392584ae04b61527bf854e035c85",
+      "dxf": "C:\\Users\\Rafael\\Documents\\Codex\\2026-11-25\\mira\\work\\comparar-224f546d\\TRZ-J-5001_AB_ACTUALIZADO1.dxf",
+      "original": "C:\\Users\\Rafael\\Documents\\Codex\\2026-11-25\\mira\\work\\comparar-224f546d\\TRZ-J-5001_AB_ACTUALIZADO1.dwg",
+      "exportHash": "e063cefe625138aa031cb119690b14fde651c2ec2f9b0e2350cc48f95484fb16"
+    },
+    {
+      "hash": "b5cbe2ae38355c5cfd674e4ebed3606767561f3e8e17acfc184133608624f969",
+      "dxf": "C:\\Users\\Rafael\\Documents\\Codex\\2026-11-25\\mira\\work\\comparar-224f546d\\TRZ-J-5001_AB_ACTUALIZADO2.dxf",
+      "original": "C:\\Users\\Rafael\\Documents\\Codex\\2026-11-25\\mira\\work\\comparar-224f546d\\TRZ-J-5001_AB_ACTUALIZADO2.dwg",
+      "exportHash": "951fcf484d5b46ee4b26cd5ef75a6e87c53ba345b2e9800e909e720e828483b7"
+    }
+  ]
+}

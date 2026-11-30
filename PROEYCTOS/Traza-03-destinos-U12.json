@@ -1,0 +1,44 @@
+{
+  "archivo": "C:/IA-CAD/PROEYCTOS/TRZ-J-2001_AB.dwg",
+  "sha256": "1a6f13c9cadfd703940a8e8a85290742097d0d5315aeaeaa888a5e430d03ee87",
+  "origen": "SE031-AIM2-006",
+  "destinos": [
+    {
+      "trazo": "9790E5",
+      "punto": [
+        411.5070255412531,
+        397.5465350000003
+      ],
+      "desviacion": 3.8303932115013595e-7,
+      "extremoOpuesto": [
+        393.5959916123841,
+        273.0144400000002
+      ],
+      "contorno": "94A0C6",
+      "rotulo": "PSL",
+      "tagCercano": "SE031-PSL-001",
+      "tipoDeEvidenciaTag": "ATTDEF",
+      "entidadTag": "94A23C",
+      "otroTrazoCoincidente": "94A16A"
+    },
+    {
+      "trazo": "97918A",
+      "punto": [
+        413.7570255407557,
+        397.5465350000003
+      ],
+      "desviacion": 3.8303932115013595e-7,
+      "extremoOpuesto": [
+        431.6680594696246,
+        273.0144400892265
+      ],
+      "contorno": "94A0CC",
+      "rotulo": "POS",
+      "tagCercano": "SE031-POS-001",
+      "tipoDeEvidenciaTag": "MTEXT",
+      "entidadTag": "94A0CE",
+      "otroTrazoCoincidente": "94A175"
+    }
+  ],
+  "criterio": "Contacto en el punto medio del borde. TAG asociado por proximidad. Borne sin confirmar."
+}

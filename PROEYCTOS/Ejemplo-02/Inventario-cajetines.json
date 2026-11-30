@@ -1,0 +1,709 @@
+{
+  "alcance": "Atributos de cajetines con COD_ENTREGADO_POR_ANGLO. El mismo codigo puede tener varias revisiones. Un campo nulo carece de valor identificable en ese cajetin.",
+  "planos": [
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN2004_R0.dwg",
+      "sha256": "adce45da27bbaff0fced7308f17be5f5754ade64ed26b8a55747b3a80bfd3d9b",
+      "cajetines": [
+        {
+          "insercion": "3A17B",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "3A1B0"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "3A1B2"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "3A1B3"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA",
+              "entidad": "3A1B4"
+            },
+            "titulo": {
+              "valor": "SISTEMA DE DETECCIÓN Y ALARMA DE INCENDIOS - DIAGRAMA DE BLOQUES 4 DE 4",
+              "entidad": "3A1BA"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-IN2004",
+              "entidad": "3A1B7"
+            },
+            "revision": {
+              "valor": "0",
+              "entidad": "3A1B8"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN2003",
+              "entidad": "3A17C",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN5002_RAB.dwg",
+      "sha256": "400eaf97cc0acfe037e2505b23ff36db46d03e74a2ca80250b374a4836488817",
+      "cajetines": [
+        {
+          "insercion": "3A17B",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "3A1B0"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "3A1B2"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "3A1B3"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DEL MOLINO SAG 1",
+              "entidad": "3A1B4"
+            },
+            "titulo": {
+              "valor": "SISTEMA DE DETECCIÓN Y ALARMA DE INCENDIOS - DIAGRAMA DE CONEXIONADO 2 DE 6",
+              "entidad": "3A1BA"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-IN5002",
+              "entidad": "3A1B7"
+            },
+            "revision": {
+              "valor": "AB",
+              "entidad": "3A1B8"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN7001",
+              "entidad": "3A17C",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN5001",
+              "entidad": "3A17E",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN5003",
+              "entidad": "3A180",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN5004",
+              "entidad": "3A182",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN5015",
+              "entidad": "3A184",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-IN5006_RB.dwg",
+      "sha256": "08f6b0be9c10dec435e2f561f53dba14a919beec7cccd8925085b3f11088130f",
+      "cajetines": [
+        {
+          "insercion": "3F946",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "3F97B"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "3F97D"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "3F97E"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA",
+              "entidad": "3F97F"
+            },
+            "titulo": {
+              "valor": "SISTEMA DE DETECCIÓN Y ALARMA DE INCENDIOS - DIAGRAMA DE CONEXIONADO 6 DE 6",
+              "entidad": "3F985"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-IN5006",
+              "entidad": "3F982"
+            },
+            "revision": {
+              "valor": "B",
+              "entidad": "3F983"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN7001",
+              "entidad": "3F947",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN5005",
+              "entidad": "3F949",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-IN5013",
+              "entidad": "3F94B",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-PD2010_RB.dwg",
+      "sha256": "c3217aad39852652020ca59a4346ae0da75e013fe600c94492fc145cc0e8ccf4",
+      "cajetines": [
+        {
+          "insercion": "45ED0",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "45F05"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "45F07"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "45F08"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA: 3210-TF-001@002",
+              "entidad": "45F09"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS -  SERVICIOS AUXILIARES - PLANTA",
+              "entidad": "45F0F"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-PD2010",
+              "entidad": "45F0C"
+            },
+            "revision": {
+              "valor": "B",
+              "entidad": "45F0D"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD2001",
+              "entidad": "45ED1",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD2002",
+              "entidad": "45ED3",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD2011",
+              "entidad": "45ED5",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD6005",
+              "entidad": "45ED7",
+              "archivosConCodigo": [
+                "QLL-ENG-5EX-240005-342-DR-3210-PD6005.dwg",
+                "QLL-ENG-5EX-240005-342-DR-3210-PD6005_R0.dwg",
+                "QLL-ENG-5EX-240005-342-DR-3210-PD6005_RB.dwg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-PD6002_RB.dwg",
+      "sha256": "22e827b1eeb7cae494419bd41c95eb05e4832ed6a93f4e80ece2e2576e80233c",
+      "cajetines": [
+        {
+          "insercion": "BFC7",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "BFFC"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "BFFE"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "BFFF"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA",
+              "entidad": "C000"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS - SOPORTES BOLAS 1 Y BOLAS 2 HOJA 2 DE 2",
+              "entidad": "C006"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-PD6002",
+              "entidad": "C003"
+            },
+            "revision": {
+              "valor": "B",
+              "entidad": "C004"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "-",
+              "entidad": "BFC8",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "-",
+              "entidad": "BFCA",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-PD6004.dwg",
+      "sha256": "32ba16cfc0beeca7d516ed0fcc977d2236111bc6c78da9e0185b256035c933fe",
+      "cajetines": [
+        {
+          "insercion": "BFC7",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "BFFC"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "BFFE"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "BFFF"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA",
+              "entidad": "C000"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS - SOPORTES SAG 1 Y SAG 2",
+              "entidad": "C006"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-PD6004",
+              "entidad": "C003"
+            },
+            "revision": {
+              "valor": "B",
+              "entidad": "C004"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "-",
+              "entidad": "BFC8",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "-",
+              "entidad": "BFCA",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-PD6005.dwg",
+      "sha256": "5f37b841ff74189283fd2fbe3802f3bcb8a223bfd998a5b46c9da9d3332c5860",
+      "cajetines": [
+        {
+          "insercion": "BFC7",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "BFFC"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "BFFE"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "BFFF"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA",
+              "entidad": "C000"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS - SOPORTES TRANSPONDER",
+              "entidad": "C006"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-PD6005",
+              "entidad": "C003"
+            },
+            "revision": {
+              "valor": "B",
+              "entidad": "C004"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "-",
+              "entidad": "BFC8",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "-",
+              "entidad": "BFCA",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-PD6005_R0.dwg",
+      "sha256": "e92e1dc3873a0d5ffe0e54dfbe2f0400fc5cbdc257d13c9c20f564ff35883647",
+      "cajetines": [
+        {
+          "insercion": "7338",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "736D"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "736F"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "7370"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA: 3210-TF-001@002",
+              "entidad": "7371"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS - SERVICIOS AUXILARES - SOPORTES  ",
+              "entidad": "7377"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-PD6005",
+              "entidad": "7374"
+            },
+            "revision": {
+              "valor": "0",
+              "entidad": "7375"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD2010",
+              "entidad": "7339",
+              "archivosConCodigo": [
+                "QLL-ENG-5EX-240005-342-DR-3210-PD2010_RB.dwg"
+              ]
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD2011",
+              "entidad": "733B",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3210-PD6005_RB.dwg",
+      "sha256": "b141ee4a2a7693502447367916c6558b45c6298b408db7601083cf5186e60cb0",
+      "cajetines": [
+        {
+          "insercion": "7338",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "736D"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "736F"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "7370"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLIENDA: 3210-TF-001@002",
+              "entidad": "7371"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS - SERVICIOS AUXILARES - SOPORTES  ",
+              "entidad": "7377"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3210-PD6005",
+              "entidad": "7374"
+            },
+            "revision": {
+              "valor": "B",
+              "entidad": "7375"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD2010",
+              "entidad": "7339",
+              "archivosConCodigo": [
+                "QLL-ENG-5EX-240005-342-DR-3210-PD2010_RB.dwg"
+              ]
+            },
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3210-PD2011",
+              "entidad": "733B",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3220-IN2002_R0.dwg",
+      "sha256": "5ef6080db13c975b823e42a1342505be402a4e697b04d0ee6c3b0f0bbf478dc8",
+      "cajetines": [
+        {
+          "insercion": "3A17B",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "3A1B0"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "3A1B2"
+            },
+            "subarea": {
+              "valor": "PEBBLES",
+              "entidad": "3A1B3"
+            },
+            "sector": {
+              "valor": "TRANSFORMADOR DE PEBBLES",
+              "entidad": "3A1B4"
+            },
+            "titulo": {
+              "valor": "SISTEMA DE DETECCIÓN Y ALARMA DE INCENDIOS - DIAGRAMA DE BLOQUES 2 DE 2",
+              "entidad": "3A1BA"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3220-IN2002",
+              "entidad": "3A1B7"
+            },
+            "revision": {
+              "valor": "0",
+              "entidad": "3A1B8"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-240005-342-DR-3220-IN2001",
+              "entidad": "3A17C",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3220-IN5005_RAB.dwg",
+      "sha256": "ee4d969b0cc6b119ad730b18392efa2f473b929067fa63384d1b7b2aecfe2c95",
+      "cajetines": [
+        {
+          "insercion": "3A17B",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "3A1B0"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "3A1B2"
+            },
+            "subarea": {
+              "valor": "PEBBLES",
+              "entidad": "3A1B3"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE PEBBLES",
+              "entidad": "3A1B4"
+            },
+            "titulo": {
+              "valor": "SISTEMA DE DETECCIÓN Y ALARMA DE INCENDIOS - PLANO MECANICO DE GABINETE 3220-FB-602-LC3",
+              "entidad": "3A1BA"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3220-IN5005",
+              "entidad": "3A1B7"
+            },
+            "revision": {
+              "valor": "AB",
+              "entidad": "3A1B8"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "QLL-ENG-5EX-230113A-342-DR-3220-IN5002",
+              "entidad": "3A17C",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-DR-3220-PD2001_R_1.dwg",
+      "sha256": "43da9a9297892aea7572f5e7533de4106dcb49090005882ba23b69c533eacc43",
+      "cajetines": [
+        {
+          "insercion": "222A8",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "222DD"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "222DF"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "222E0"
+            },
+            "sector": {
+              "valor": "TRANSFORMADORES DE MOLINOS PEBBLES",
+              "entidad": "222E1"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS - TRANSFORMADORES DE PEBBLES - PLANTA",
+              "entidad": "222E7"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-DR-3220-PD2001",
+              "entidad": "222E4"
+            },
+            "revision": {
+              "valor": "RL1",
+              "entidad": "222E5"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "-",
+              "entidad": "222A9",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "-",
+              "entidad": "222AB",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "-",
+              "entidad": "222AD",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "QLL-ENG-5EX-240005-342-SK-3220-PD6001_RB.dwg",
+      "sha256": "354f612e447dc7b4147dbde9ff514c5110d6c3826adddccf206400258fd82422",
+      "cajetines": [
+        {
+          "insercion": "222CB",
+          "bloque": "A1_Angloamerican",
+          "datos": {
+            "proyecto": {
+              "valor": "IMPLEMENTACIÓN DE MEJORAR EN EL SISTEMA CONTRAINCENDIOS POR RECOMENDACIÓN GRC",
+              "entidad": "22300"
+            },
+            "area": {
+              "valor": "MINA QUELLAVECO",
+              "entidad": "22302"
+            },
+            "subarea": {
+              "valor": "MOLIENDA",
+              "entidad": "22303"
+            },
+            "sector": {
+              "valor": "TRANSFORMADOR DE PEBBLES 3220-TF-001",
+              "entidad": "22304"
+            },
+            "titulo": {
+              "valor": "SISTEMA CONTRA INCENDIOS TRANSFORMADOR  3220-TF-001 - CÁLCULO HIDRÁULICO",
+              "entidad": "2230A"
+            },
+            "codigo": {
+              "valor": "QLL-ENG-5EX-240005-342-SK-3220-PD6001",
+              "entidad": "22307"
+            },
+            "revision": {
+              "valor": "B",
+              "entidad": "22308"
+            }
+          },
+          "referencias": [
+            {
+              "codigo": "-",
+              "entidad": "222CC",
+              "archivosConCodigo": []
+            },
+            {
+              "codigo": "-",
+              "entidad": "222CE",
+              "archivosConCodigo": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

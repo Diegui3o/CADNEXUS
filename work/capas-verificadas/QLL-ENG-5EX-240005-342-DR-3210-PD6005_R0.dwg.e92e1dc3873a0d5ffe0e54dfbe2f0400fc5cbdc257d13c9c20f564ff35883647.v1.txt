@@ -1,0 +1,261 @@
+QLL-ENG-5EX-240005-342-DR-3210-PD6005_R0.dwg | 260 capas | ezdxf 1.4.5
+0 | 49 entidades | Continuous | ACI 7
+Defpoints | 6 entidades | Continuous | ACI 7 | no imprime
+C-ANNO-TABL | 0 entidades | Continuous | ACI 1
+C-ANNO-TABL-PATT | 0 entidades | Continuous | ACI 7
+C-ANNO-TABL-TEXT | 0 entidades | Continuous | ACI 150
+C-ANNO-TABL-TITL | 0 entidades | Continuous | ACI 150
+C-ANNO-TABL-TTBL | 0 entidades | Continuous | ACI 5
+C-PROP-BRNG | 0 entidades | Continuous | ACI 92
+C-PROP-TEXT | 0 entidades | Continuous | ACI 92
+C-PROP-LINE | 0 entidades | Continuous | ACI 230
+C-ROAD-ASSM | 0 entidades | Continuous | ACI 40
+C-ROAD-ASSM-BLIN | 0 entidades | Continuous | ACI 1
+C-ROAD-ASSM-OFFS | 0 entidades | Continuous | ACI 1
+C-ROAD-BRNG | 0 entidades | Continuous | ACI 1
+C-ROAD-CNTR | 0 entidades | CENTER2 | ACI 1
+C-ROAD-CORR | 0 entidades | Continuous | ACI 5
+C-ROAD-CORR-BNDY | 0 entidades | CENTER2 | ACI 1
+C-ROAD-FEAT | 0 entidades | Continuous | ACI 182
+C-ROAD-LABL | 0 entidades | Continuous | ACI 92
+C-ROAD-LINE-EXTN | 0 entidades | HIDDEN | ACI 252
+C-ROAD-LINK | 0 entidades | Continuous | ACI 150
+C-ROAD-MARK | 0 entidades | Continuous | ACI 212
+C-ROAD-PROF | 0 entidades | DASHED | ACI 1
+C-ROAD-PROF-DIAG | 0 entidades | Continuous | ACI 150
+C-ROAD-PROF-GRID-GEOM | 0 entidades | Continuous | ACI 5
+C-ROAD-PROF-GRID-MAJR | 0 entidades | Continuous | ACI 8
+C-ROAD-PROF-GRID-MINR | 0 entidades | Continuous | ACI 8
+C-ROAD-PROF-LINE-EXTN | 0 entidades | HIDDEN | ACI 252
+C-ROAD-PROF-PNTS | 0 entidades | HIDDEN | ACI 252
+C-ROAD-PROF-STAN-MAJR | 0 entidades | Continuous | ACI 11
+C-ROAD-PROF-STAN-MINR | 0 entidades | Continuous | ACI 11
+C-ROAD-PROF-TEXT | 0 entidades | Continuous | ACI 11
+C-ROAD-PROF-TICK | 0 entidades | Continuous | ACI 7
+C-ROAD-PROF-TITL | 0 entidades | Continuous | ACI 11
+C-ROAD-PROF-TTLB | 0 entidades | Continuous | ACI 5
+C-ROAD-SAMP | 0 entidades | HIDDEN | ACI 150
+C-ROAD-SAMP-TEXT | 0 entidades | Continuous | ACI 11
+C-ROAD-SECT | 0 entidades | Continuous | ACI 7
+C-ROAD-SECT-DIAG | 0 entidades | Continuous | ACI 212
+C-ROAD-SECT-GRID | 0 entidades | Continuous | ACI 7
+C-ROAD-SECT-TEXT | 0 entidades | Continuous | ACI 92
+C-ROAD-SECT-TICK | 0 entidades | Continuous | ACI 7
+C-ROAD-SECT-TITL | 0 entidades | Continuous | ACI 92
+C-ROAD-SECT-TTLB | 0 entidades | Continuous | ACI 5
+C-ROAD-SHAP | 0 entidades | Continuous | ACI 32
+C-ROAD-SHAP-PATT | 0 entidades | Continuous | ACI 7
+C-ROAD-STAN | 0 entidades | Continuous | ACI 11
+C-ROAD-STAN-MAJR | 0 entidades | Continuous | ACI 11
+C-ROAD-STAN-MINR | 0 entidades | Continuous | ACI 11
+C-STRM-CNTR | 0 entidades | CENTER2 | ACI 170
+C-STRM-PIPE | 0 entidades | Continuous | ACI 170
+C-STRM-PROF | 0 entidades | Continuous | ACI 170
+C-STRM-STRC | 0 entidades | Continuous | ACI 170
+C-STRM-TEXT | 0 entidades | Continuous | ACI 7
+C-TINN | 0 entidades | Continuous | ACI 4
+C-TINN-BNDY | 0 entidades | Continuous | ACI 110
+C-TINN-VIEW | 0 entidades | Continuous | ACI 252
+C-TOPO-GRAD | 0 entidades | Continuous | ACI 94
+C-TOPO-MAJR | 0 entidades | Continuous | ACI 9
+C-TOPO-MINR | 0 entidades | Continuous | ACI 8
+C-TOPO-TEXT | 0 entidades | Continuous | ACI 7
+C-TOPO-USER | 0 entidades | Continuous | ACI 40
+C-TOPO-WSHD | 0 entidades | Continuous | ACI 150
+V-CTRL-LINE-DIRC | 0 entidades | Continuous | ACI 6
+V-CTRL-LINE-NETW | 0 entidades | Continuous | ACI 11
+V-CTRL-LINE-SHOT | 0 entidades | Continuous | ACI 45
+V-CTRL-TRAV | 0 entidades | Continuous | ACI 150
+V-CTRL-TRAV-ERRO | 0 entidades | Continuous | ACI 92
+V-NODE | 0 entidades | Continuous | ACI 1
+V-NODE-TEXT | 0 entidades | Continuous | ACI 11
+V-SURV-LABL | 0 entidades | Continuous | ACI 122
+V-SURV-LINE | 0 entidades | Continuous | ACI 150
+C-TOPO-WSHD-TEXT | 0 entidades | Continuous | ACI 7
+C-TOPO-CONT-TEXT | 0 entidades | Continuous | ACI 7
+C-STRM-PIPE-PATT | 0 entidades | Continuous | ACI 7
+C-STRM-STRC-PATT | 0 entidades | Continuous | ACI 7
+C-ROAD-PROF-STAN-GEOM | 0 entidades | Continuous | ACI 11
+C-ROAD-PROF-GRID | 0 entidades | Continuous | ACI 150
+C-TOPO-FEAT | 0 entidades | Continuous | ACI 94
+C-ANNO | 0 entidades | Continuous | ACI 7
+V-SURV-FIGR | 0 entidades | Continuous | ACI 150
+V-SURV-NTWK | 0 entidades | Continuous | ACI 150
+C-ANNO-MATC | 0 entidades | DASHED | ACI 7
+C-ANNO-MATC-TEXT | 0 entidades | Continuous | ACI 150
+C-ANNO-VFRM | 0 entidades | Continuous | ACI 150 | no imprime
+C-ANNO-VFRM-TEXT | 0 entidades | Continuous | ACI 11
+C-ROAD-TABL | 0 entidades | Continuous | ACI 1
+C-STRM-TABL | 0 entidades | Continuous | ACI 1
+V-CTRL-NODE-KNOW | 0 entidades | Continuous | ACI 92
+V-CTRL-NODE-UNKN | 0 entidades | Continuous | ACI 1
+V-CTRL-NODE-SHOT | 0 entidades | Continuous | ACI 11
+C-ROAD-CORR-PATT | 0 entidades | Continuous | ACI 150
+C-ROAD-SECT-LABL | 0 entidades | Continuous | ACI 92
+V-NODE-SIGN | 0 entidades | Continuous | ACI 1
+V-CTRL-VCPT | 0 entidades | Continuous | ACI 150
+V-NODE-WATR | 0 entidades | Continuous | ACI 5
+V-NODE-BNDY | 0 entidades | Continuous | ACI 1
+V-CTRL-HCPT | 0 entidades | Continuous | ACI 150
+V-NODE-TREE | 0 entidades | Continuous | ACI 62
+V-NODE-SSWR | 0 entidades | Continuous | ACI 92
+V-NODE-STRM | 0 entidades | Continuous | ACI 92
+V-NODE-NGAS | 0 entidades | Continuous | ACI 11
+V-NODE-POLE | 0 entidades | Continuous | ACI 1
+V-CTRL-BMRK | 0 entidades | Continuous | ACI 150
+C-TOPO-MAJR-N | 0 entidades | Continuous | ACI 92
+C-TOPO-MINR-N | 0 entidades | Continuous | ACI 11
+C-TOPO-CONT-TEXT-N | 0 entidades | Continuous | ACI 1
+C-PROP-RSRV | 0 entidades | Continuous | ACI 94
+C-PROP-BNDY | 0 entidades | Continuous | ACI 150
+C-ESMT-ROAD | 0 entidades | Continuous | ACI 23
+C-PROP-LOTS | 0 entidades | Continuous | ACI 6
+C-TOPO-GRAD-CUTS | 0 entidades | Continuous | ACI 1
+C-TOPO-GRAD-FILL | 0 entidades | Continuous | ACI 94
+C-ROAD-CNTR-N | 0 entidades | Continuous | ACI 92
+C-ROAD-LINE | 0 entidades | Continuous | ACI 1
+C-ROAD-CURV | 0 entidades | Continuous | ACI 5
+C-ROAD-SPIR | 0 entidades | Continuous | ACI 92
+C-ROAD-TEXT | 0 entidades | Continuous | ACI 11
+C-ROAD-PROF-LINE | 0 entidades | Continuous | ACI 1
+C-ROAD-PROF-CURV | 0 entidades | Continuous | ACI 5
+C-ROAD-PROF-PARB | 0 entidades | Continuous | ACI 7
+C-ROAD-PROF-ASMC | 0 entidades | Continuous | ACI 92
+C-ROAD-PROF-PROP | 0 entidades | Continuous | ACI 150
+C-ROAD-PROF-LTOF | 0 entidades | Continuous | ACI 11
+C-ROAD-PROF-RTOF | 0 entidades | Continuous | ACI 1
+C-ROAD-SECT-N | 0 entidades | Continuous | ACI 150
+C-SSWR-CNTR | 0 entidades | Continuous | ACI 200
+C-SSWR-PIPE | 0 entidades | Continuous | ACI 200
+C-SSWR-PIPE-PATT | 0 entidades | Continuous | ACI 7
+C-SSWR-PROF | 0 entidades | Continuous | ACI 200
+C-SSWR-STRC | 0 entidades | Continuous | ACI 200
+C-SSWR-STRC-PATT | 0 entidades | Continuous | ACI 200
+C-SSWR-TEXT | 0 entidades | Continuous | ACI 7
+V-SITE-FNCE | 0 entidades | FENCELINE2 | ACI 150
+V-SITE-VEGE | 0 entidades | Continuous | ACI 80
+V-BLDG-OTLN | 0 entidades | Continuous | ACI 170
+V-ROAD-CURB | 0 entidades | Continuous | ACI 11
+V-ROAD-CNTR | 0 entidades | CENTER | ACI 1
+C-ANNO-MATC-PATT | 0 entidades | Continuous | ACI 7
+C-TOPO-GRAD-TEXT | 0 entidades | Continuous | ACI 11
+C-ROAD-MASS-LINE | 0 entidades | Continuous | ACI 7
+C-ROAD-MASS-VIEW | 0 entidades | Continuous | ACI 7
+C-PROP-LINE-TEXT | 0 entidades | Continuous | ACI 7
+C-ROAD-MASS-LINE-FREE | 0 entidades | Continuous | ACI 150
+C-ROAD-MASS-LINE-OVER | 0 entidades | Continuous | ACI 11
+C-ROAD-MASS-VIEW-TITL | 0 entidades | Continuous | ACI 7
+C-ROAD-MASS-VIEW-TEXT | 0 entidades | Continuous | ACI 11
+C-ROAD-MASS-VIEW-TTLB | 0 entidades | Continuous | ACI 5
+C-ROAD-MASS-VIEW-GRID-MAJR | 0 entidades | Continuous | ACI 252
+C-ROAD-MASS-VIEW-GRID-MINR | 0 entidades | Continuous | ACI 254
+C-ROAD-INTS | 0 entidades | Continuous | ACI 5
+A-BLDG | 0 entidades | Continuous | ACI 7
+C-ROAD-INTS-TEXT | 0 entidades | Continuous | ACI 7
+C-STRM-SCTN | 0 entidades | Continuous | ACI 200
+C-ROAD-PROF-PROJ | 0 entidades | Continuous | ACI 92
+C-ROAD-SECT-PROJ | 0 entidades | Continuous | ACI 92
+V-NODE-BORE | 0 entidades | Continuous | ACI 1
+C-ROAD-PROF-LABL | 0 entidades | Continuous | ACI 92
+A-BLDG-FPRT | 0 entidades | Continuous | ACI 7
+A-PROP-LINE | 0 entidades | Continuous | ACI 7
+A-BLDG-UTIL | 0 entidades | Continuous | ACI 7
+A-BLDG-SITE | 0 entidades | Continuous | ACI 7
+C-ROAD | 0 entidades | Continuous | ACI 7
+V-SITE-SCAN | 0 entidades | Continuous | ACI 7
+C-ROAD-SELV-VIEW-TEXT | 0 entidades | Continuous | ACI 11
+C-ROAD-SELV-VIEW-TITL | 0 entidades | Continuous | ACI 11
+C-ROAD-SELV-VIEW-TTLB | 0 entidades | Continuous | ACI 5
+C-ROAD-SELV-VIEW-TICK | 0 entidades | Continuous | ACI 7
+C-HYDR-CTCH | 0 entidades | Continuous | ACI 6
+C-HYDR-CTCH-BNDY | 0 entidades | Continuous | ACI 6
+C-HYDR-CTCH-DSPT | 0 entidades | Continuous | ACI 5
+C-HYDR-CTCH-FPTH | 0 entidades | Continuous | ACI 4
+C-HYDR-CTCH-FPTH-TEXT | 0 entidades | Continuous | ACI 7
+C-HYDR-CTCH-FSPT | 0 entidades | Continuous | ACI 30
+C-HYDR-CTCH-HDPT | 0 entidades | Continuous | ACI 2
+C-HYDR-TEXT | 0 entidades | Continuous | ACI 7
+C-WATR-CNTR | 0 entidades | Continuous | ACI 5
+C-WATR-PIPE | 0 entidades | Continuous | ACI 5
+C-WATR-PIPE-PATT | 0 entidades | Continuous | ACI 7
+C-WATR-PROF | 0 entidades | Continuous | ACI 5
+C-WATR-FITT | 0 entidades | Continuous | ACI 5
+C-WATR-TEXT | 0 entidades | Continuous | ACI 7
+C-WATR-APPT | 0 entidades | Continuous | ACI 5
+C-RAIL-CANT-VIEW-TITL | 0 entidades | Continuous | ACI 7
+C-RAIL-CANT-VIEW-TTLB | 0 entidades | Continuous | ACI 254
+C-RAIL-CANT-VIEW-TEXT | 0 entidades | Continuous | ACI 11
+C-RAIL-CANT-VIEW-TICK | 0 entidades | Continuous | ACI 254
+C-RAIL-CANT-VIEW-RGHT | 0 entidades | Continuous | ACI 1
+C-RAIL-CANT-VIEW-LEFT | 0 entidades | Continuous | ACI 5
+C-RAIL-CANT-VIEW-CNTR | 0 entidades | Continuous | ACI 7
+C-RAIL-CANT-VIEW-EQLB | 0 entidades | Continuous | ACI 4
+C-WATR-SCTN | 0 entidades | Continuous | ACI 5
+C-WATR-FITT-PATT | 0 entidades | Continuous | ACI 7
+C-WATR-APPT-PATT | 0 entidades | Continuous | ACI 7
+C-WATR-TABL | 0 entidades | Continuous | ACI 7
+C-ROAD-SECT-BUFR | 0 entidades | DASHED2 | ACI 6 | no imprime
+C-BRDG-PIER | 0 entidades | Continuous | ACI 1
+C-BRDG-FOUNDATION | 0 entidades | Continuous | ACI 2
+C-BRDG-GIRDER | 0 entidades | Continuous | ACI 3
+C-BRDG-ABUTMENT | 0 entidades | Continuous | ACI 4
+C-BRDG-DECK | 0 entidades | Continuous | ACI 5
+C-BRDG-GENERICOBJECT | 0 entidades | Continuous | ACI 6
+C-RAIL-TURNOUT | 0 entidades | Continuous | ACI 7
+61 | 0 entidades | Continuous | ACI 7
+62 | 0 entidades | Continuous | ACI 7
+Logo Angloamerican | 0 entidades | Continuous | RGB #192961
+G-Formatos | 1 entidades | Continuous | ACI 7
+X-TEXT | 23 entidades | Continuous | ACI 7
+X-DIM | 101 entidades | Continuous | ACI 40
+X-SYMB | 8 entidades | Continuous | ACI 1
+F-AUC | 97 entidades | CENTER | ACI 122
+X-TIT | 0 entidades | Continuous | ACI 6
+X-SYM | 3 entidades | Continuous | ACI 2
+F-DIM | 0 entidades | Continuous | ACI 40
+FX-EQPM-SUPP | 190 entidades | Continuous | ACI 2
+Top (Plan) View2-MISC | 5 entidades | Continuous | ACI 7
+Top (Plan) View2-STEEL | 16 entidades | Continuous | ACI 9
+Top (Plan) View-CENTER | 0 entidades | CENTER2 | ACI 1
+Top (Plan) View-MISC | 7 entidades | Continuous | ACI 7
+Top (Plan) View-PIPING | 8 entidades | Continuous | ACI 5
+Top (Plan) View-SUPPORTS | 9 entidades | Continuous | ACI 9
+Left View-CENTER | 0 entidades | CENTER2 | ACI 1
+Left View-HIDDEN | 3 entidades | HIDDEN2 | ACI 7
+Left View-MISC | 11 entidades | Continuous | ACI 7
+Left View-PIPING | 6 entidades | Continuous | ACI 5
+Left View-SUPPORTS | 80 entidades | Continuous | ACI 9
+Left View-STEEL | 4 entidades | Continuous | ACI 9
+Muros | 37 entidades | Continuous | ACI 7
+QLL-160-4FS-240005-350-DR-3210-PD2007_R11_dwg | 2 entidades | Continuous | RGB #767676
+Mobiliario | 767 entidades | Continuous | ACI 7
+Uniones de tubería | 500 entidades | Continuous | ACI 7
+Tuberías | 57 entidades | Continuous | ACI 7
+Accesorios de conductos | 79 entidades | Continuous | ACI 7
+Eje | 4 entidades | Continuous | ACI 7
+Techos | 47 entidades | Continuous | ACI 7
+F-EXIS | 0 entidades | Continuous | RGB #808080
+FX-EQPM-APIP | 33 entidades | Continuous | RGB #FF00FF
+000-Center Lines | 0 entidades | IMPORT-DASHDOT2 | RGB #FF0000
+geometry | 0 entidades | Continuous | ACI 7
+Default | 0 entidades | Continuous | ACI 7
+_Auto | 0 entidades | Continuous | ACI 7
+FX-EQPM-UPIP | 0 entidades | IMPORT-HIDDEN _4_ | RGB #FF00FF
+_Líneas_ | 3 entidades | Continuous | RGB #00A600
+Tubos | 0 entidades | Continuous | ACI 7
+Uniones de tubo | 0 entidades | Continuous | ACI 7
+Bajada | 4 entidades | Continuous | RGB #007F00
+Subida | 4 entidades | Continuous | RGB #007F00
+ClippingExtens | 0 entidades | Continuous | ACI 7
+DrawingExtens | 0 entidades | Continuous | ACI 7
+000-Column Buble | 0 entidades | Continuous | ACI 7
+F-CONT | 2 entidades | Continuous | ACI 7
+Secciones | 19 entidades | Continuous | ACI 7
+Niveles | 0 entidades | Continuous | ACI 7
+S-STEEL-C3 | 0 entidades | Continuous | ACI 3
+Títulos de vista | 0 entidades | Continuous | ACI 7
+X-TITL | 0 entidades | Continuous | ACI 6
+X-AUL3 | 0 entidades | Continuous | ACI 3
+40GENE_106_TEXT | 0 entidades | Continuous | ACI 7
+Equipos mecánicos | 14 entidades | Continuous | ACI 7
+Modelos genéricos | 1 entidades | Continuous | ACI 7

@@ -1,0 +1,30 @@
+﻿{
+    "tipo":  "propuesta-par-idc",
+    "fechaUtc":  "2026-11-25T22:54:48.0251772Z",
+    "tag":  "SE031-AIM2-004-IDC1",
+    "fuentes":  [
+                    {
+                        "archivo":  "TRZ-J-5001_AB_ACTUALIZADO.dwg",
+                        "sha256":  "989258d434d09303a745f3badf974283f615584e8399084ad1d733da7dfdad95"
+                    },
+                    {
+                        "archivo":  "TRZ-J-2001_AB.dwg",
+                        "sha256":  "1a6f13c9cadfd703940a8e8a85290742097d0d5315aeaeaa888a5e430d03ee87"
+                    }
+                ],
+    "evidencias":  [
+                       {
+                           "archivo":  "TRZ-J-5001_AB_ACTUALIZADO",
+                           "id":  "98426B",
+                           "capa":  "X-TEXT",
+                           "texto":  "SE031-AIM2-004-IDC1"
+                       },
+                       {
+                           "archivo":  "TRZ-J-2001_AB",
+                           "id":  "978D6C",
+                           "capa":  "X-TEXT",
+                           "texto":  "SE031-AIM2-004-IDC1"
+                       }
+                   ],
+    "criterio":  "Tag exacto y una entidad indexada en cada dibujo"
+}

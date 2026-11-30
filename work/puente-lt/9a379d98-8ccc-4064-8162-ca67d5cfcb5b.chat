@@ -1,0 +1,14 @@
+﻿[
+    {
+        "content":  "HOLA",
+        "role":  "user"
+    },
+    {
+        "content":  "Hola, ¿qué puedo ayudarte hoy?",
+        "role":  "assistant"
+    },
+    {
+        "content":  "¿Qué cambió en el circuito SE031-AIM2-006-IDC1?",
+        "role":  "user"
+    }
+]
