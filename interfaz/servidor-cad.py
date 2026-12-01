@@ -53,6 +53,26 @@ def revisar_modulo(modulo:str)->str:
 def solicitar_correccion_siglas(modulo:str)->str:
     """Solicita aprobación humana en Windows para corregir siglas en una copia _lc."""
     return run(['powershell.exe','-NoProfile','-ExecutionPolicy','RemoteSigned','-File',str(here/'aprobar.ps1'),ident(modulo,r'\d{3}')])
+
+@mcp.tool()
+def buscar_archivo(patron: str) -> str:
+    """Busca archivos por nombre o patron en C:\\IA-CAD, Documentos\\IA-CAD y SynologyDrive."""
+    import glob, os
+    bases = [
+        r"C:\IA-CAD",
+        r"C:\Users\Rafael\Documents\IA-CAD",
+        r"C:\Users\Rafael\SynologyDrive1",
+    ]
+    resultados = []
+    for base in bases:
+        if not os.path.isdir(base):
+            continue
+        for ruta in glob.glob(os.path.join(base, "**", f"*{patron}*"), recursive=True):
+            if os.path.isfile(ruta):
+                resultados.append(ruta)
+    if not resultados:
+        return f"Sin coincidencias para '{patron}'"
+    return "\n".join(resultados[:100])
 if __name__ == '__main__':
     if len(sys.argv) == 3 and sys.argv[1] == '--revisiones':
         sys.stdout.reconfigure(encoding='utf-8')

@@ -1,6 +1,8 @@
 const http = require('node:http');
 const consult = require('./consultas-cad.cjs');
 const showGap = require('./mostrar-hueco.cjs');
+const { buildManualContext } = require('./consultar-manual.cjs');
+const { handleDwgSearch, handleDwgSelection } = require('./buscar-y-abrir-dwg.cjs');
 const fs = require('node:fs');
 const path = require('node:path');
 const execute = require('node:util').promisify(require('node:child_process').execFile);
@@ -80,13 +82,14 @@ function answer(res,body,content) {
 }
 http.createServer(async (req,res) => {
     if (req.headers.authorization !== auth) {res.writeHead(401).end();return;}
-    if (!['/v1/chat/completions','/v1/models'].includes(req.url)) {res.writeHead(404).end();return;}
+    console.log('[chat-cad] ' + req.method + ' ' + req.url);
+                if (!['/v1/chat/completions','/v1/models'].includes(req.url)) {res.writeHead(404).end();return;}
     try {
         const chunks = [];
         for await (const chunk of req) chunks.push(chunk);
         let data = Buffer.concat(chunks);
         if (req.url === '/v1/chat/completions') {
-            const body = JSON.parse(data);
+            let body = JSON.parse(data);
             const latest=messageText(body.messages?.at(-1));
             if(/\\\\[^\\\s]+\\|synologydrive[\\/]|(?:descarg|conect|entra|acced|borra|mueve|abre|copia|sincroniz)\w*.{0,80}\b(?:s[yi][gn]+[a-z]*ology|nas|servidor)\b/i.test(latest)){
                 answer(res,body,require('../solo-local.cjs').requestFile(latest));return;
@@ -98,6 +101,8 @@ http.createServer(async (req,res) => {
             }
             const selection = await followup(body);
             if (selection) {answer(res,body,selection);return;}
+            const dwgPicked = await handleDwgSelection(body.messages || [], acad);
+            if (dwgPicked) {answer(res,body,dwgPicked);return;}
             const last = body.messages?.at(-1);
             routing: if (last?.role === 'user') {
                 const previous = body.messages.at(-2);
@@ -228,31 +233,147 @@ http.createServer(async (req,res) => {
                         answer(res,body,stdout.trim());return;
                     }
                 }
+                const manualPrompt = buildManualContext(messageText(last));
+                if (manualPrompt) { 
+                    body = {
+                        ...body,
+                        messages: body.messages.map((m, idx) => idx === body.messages.length - 1 ? { ...m, content: manualPrompt } : m)
+                    };
+                    data = Buffer.from(JSON.stringify(body));
+                }
+
                 const labelView=await require('./mostrar-rotulo.cjs')(messageText(last),report,
                     priorQuestion?.role==='user'?messageText(priorQuestion):'',acad,mcp.command);
                 if(labelView){answer(res,body,labelView);return;}
                 const view = await showGap(messageText(last),report,acad);
                 if (view) {answer(res,body,view);return;}
-                const result = await consult(messageText(last),previous?.role==='assistant'?messageText(previous):'');
+                const result = manualPrompt ? null : await consult(messageText(last),previous?.role==='assistant'?messageText(previous):'');
                 if (result) {answer(res,body,result);return;}
+                const dwgFound = await handleDwgSearch(messageText(last), acad);
+                if (dwgFound) {answer(res,body,dwgFound);return;}
+
+            }
+            const rawPrompt = messageText(last);
+            const normPrompt = rawPrompt.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+            const wantsSearch = /\b(busca|buscar|encuentra|encontrar|localiza|localizar|ubica|ubicar|muestra|mostrar)\b/.test(normPrompt);
+            const wantsOpen = /\b(abre|abrir|abrel[oa]|abran|lanza|lanzar|autocad)\b/.test(normPrompt);
+            if (wantsSearch || wantsOpen) {
+                const fileMatch = rawPrompt.match(/([A-Za-z0-9._-]+\.dwg)\b/i);
+                const codeMatch = rawPrompt.match(/\b(\d{4,6}(?:-[A-Za-z0-9]+)*)\b/);
+                const folderMatch = normPrompt.match(/\ben\s+(?:la\s+|el\s+|las\s+|los\s+)?(?:carpeta|ruta|directorio|folder)\s+([a-z0-9_.-]+?)(?=\s+(?:y\s+|para\s+|donde\s+|que\s+|por\s+favor|$)|$)/i);
+                const folderHint = folderMatch ? folderMatch[1].trim() : '';
+                const pattern = (fileMatch ? fileMatch[1] : (codeMatch ? `*${codeMatch[1]}*` : '*.dwg')).toLowerCase();
+                const home = require('node:os').homedir();
+                const roots = [
+                    'C:\\IA-CAD',
+                    path.join(home, 'Documents'),
+                    path.join(home, 'Desktop'),
+                    path.join(home, 'Downloads'),
+                    'D:\\',
+                    'E:\\'
+                ];
+                const skipDirs = new Set(['windows', 'program files', 'program files (x86)', 'programdata', '$recycle.bin', 'system volume information', 'node_modules', '.git']);
+                const matchedFiles = [];
+                const walk = (dirPath, depth = 0) => {
+                    if (depth > 6) return;
+                    let entries = [];
+                    try { entries = fs.readdirSync(dirPath, { withFileTypes: true }); } catch (err) { console.error("[chat-cad] catch:", err); return; }
+                    for (const entry of entries) {
+                        const nameLc = entry.name.toLowerCase();
+                        if (entry.isDirectory()) {
+                            if (!skipDirs.has(nameLc) && !nameLc.startsWith('appdata')) {
+                                walk(path.join(dirPath, entry.name), depth + 1);
+                            }
+                        } else if (entry.isFile() && nameLc.endsWith('.dwg')) {
+                            const full = path.join(dirPath, entry.name);
+                            const cleanPat = pattern.replace(/^\*+|\*+$/g, '');
+                            const nameOk = !cleanPat || nameLc.includes(cleanPat);
+                            const dirOk = !folderHint || full.toLowerCase().includes(folderHint);
+                            if (nameOk && dirOk) {
+                                let stat = null;
+                                try { stat = fs.statSync(full); } catch (err) { console.error("[chat-cad] catch:", err);}
+                                matchedFiles.push({ full, mtime: stat ? stat.mtimeMs : 0, size: stat ? stat.size : 0 });
+                            }
+                        }
+                    }
+                };
+                for (const r of roots) { if (fs.existsSync(r)) walk(r, 0); }
+                matchedFiles.sort((a, b) => b.mtime - a.mtime);
+                if (!matchedFiles.length) {
+                    answer(res, body, folderHint
+                        ? `No encontré archivos .dwg que coincidan con "${pattern}" en carpetas que contengan "${folderHint}".`
+                        : `No encontré archivos .dwg que coincidan con "${pattern}".`);
+                    return;
+                }
+                const lines = matchedFiles.slice(0, 10).map((f, idx) => `${idx + 1}. ${f.full} (${f.size} bytes)`);
+                let extra = '';
+                if (wantsOpen) {
+                    const target = matchedFiles[0].full;
+                    try {
+                        const child = require('node:child_process').spawn(acad, [target], { detached: true, stdio: 'ignore', windowsHide: false });
+                        child.unref();
+                        extra = `\n\nAbriendo en AutoCAD LT 2027:\n${target}`;
+                    } catch (err) {
+                        extra = `\n\nNo se pudo abrir en AutoCAD LT 2027: ${err.message}`;
+                    }
+                }
+                answer(res, body, `Archivos encontrados:\n${lines.join('\n')}${extra}`);
+                return;
             }
             // Only registered IA-CAD tools may be requested by the local model.
-            const allowed=new Set(['seguir_trazo','consultar_revisiones_cajetin','buscar_planos','revisar_modulo','solicitar_correccion_siglas']);
+            const allowed=new Set(['seguir_trazo','consultar_revisiones_cajetin','buscar_planos','revisar_modulo','solicitar_correccion_siglas','buscar_archivo']);
             if(body.tools || body.functions){
                 body.tools=(body.tools||[]).filter(t=>t.type==='function' && allowed.has(t.function?.name));
                 if(!body.tools.length) delete body.tools;
+                if(manualPrompt){ delete body.tools; body.tool_choice='none'; }
                 delete body.tool_choice; delete body.functions; delete body.function_call;
                 data=Buffer.from(JSON.stringify(body));
             }
         }
-        const headers={...req.headers};delete headers['transfer-encoding'];headers['content-length']=data.length;
+        
+        // ─── Inyectar prompt de sistema con herramientas disponibles ───
+        try {
+            const bodyObj = JSON.parse(data.toString());
+            if (bodyObj.messages && bodyObj.messages.length > 0) {
+                const systemPrompt = manualPrompt
+                    ? {
+                        role: 'system',
+                        content: 'Eres un ingeniero especialista en sistemas AFEX (A100000 y A100006). Entiende, sintetiza y relaciona los conceptos del contexto con tus propias palabras y criterio técnico. No copies ni pegues texto del PDF, no uses comillas para transcribir frases del manual ni uses bloques de cita (>) salvo que el usuario lo pida expresamente. Indica entre paréntesis el manual y bloque de origen (ej. A100000, bloque 342), no inventes ni asignes frecuencias que no figuren en los extractos, aclara qué queda incompleto y no llames a herramientas de planos ni cajetines.'
+                    }
+                    : {
+                        role: 'system',
+                        content: 'Eres un asistente CAD. Tienes estas herramientas MCP disponibles:\n' +
+                            '1. buscar_archivo(patron): busca archivos por nombre en el disco. Usala cuando el usuario pida \'busca el archivo X\' o \'encuentra X\'.\n' +
+                            '2. consultar_revisiones_cajetin(plano): consulta revisiones de un plano (ej: PD6005).\n' +
+                            '3. buscar_planos(palabras): busca planos por palabras clave.\n' +
+                            '4. seguir_trazo(plano, entidad): sigue un cable en un plano.\n' +
+                            '5. revisar_modulo(modulo): revisa modulos TRZ.\n\n' +
+                            'Cuando el usuario pida buscar un archivo, llama a buscar_archivo con el patron (ej: \'90049\'). ' +
+                            'NO respondas con preguntas aclaratorias si el patron es claro. ' +
+                            'NO generes JSON de tool_search. Usa directamente la herramienta buscar_archivo.'
+                    };
+                if (manualPrompt) { 
+                    if (typeof bodyObj.frequency_penalty !== 'number') bodyObj.frequency_penalty = 0.3; bodyObj.messages = bodyObj.messages.filter(m => m.role !== 'system');
+                    bodyObj.messages.unshift(systemPrompt);
+                    data = Buffer.from(JSON.stringify(bodyObj));
+                } else if (!bodyObj.messages.some(m => m.role === 'system')) {
+                    bodyObj.messages.unshift(systemPrompt);
+                    data = Buffer.from(JSON.stringify(bodyObj));
+                }
+            }
+        } catch (e) {
+            // Si falla, ignorar y seguir con el body original
+            console.error('[chat-cad] Error inyectando system prompt:', e.message);
+        }
+const headers={...req.headers};delete headers['transfer-encoding'];headers['content-length']=data.length;
         const upstream = http.request({hostname:'127.0.0.1',port:18421,method:req.method,path:req.url,headers},reply=>{
             res.writeHead(reply.statusCode,reply.headers);reply.pipe(res);
         });
-        upstream.on('error',()=>res.writeHead(502).end());
+        upstream.on('error',(err)=>{console.error('[chat-cad] upstream error:',err.message);res.writeHead(502,{'Content-Type':'application/json'}).end(JSON.stringify({error:{message:'Motor LLM no responde. Verifica que llama-server esta activo en 18421.'}}));});
+upstream.setTimeout(120000,()=>{console.error('[chat-cad] upstream timeout (120s)');upstream.destroy();res.writeHead(504,{'Content-Type':'application/json'}).end(JSON.stringify({error:{message:'Motor LLM timeout tras 120s.'}}));});
         res.on('close',()=>upstream.destroy());
         upstream.end(data);
-    } catch {
+    } catch (err) { console.error("[chat-cad] catch:", err);
         res.writeHead(500,{'Content-Type':'application/json'}).end(JSON.stringify({error:{message:'No se pudo completar la consulta local.'}}));
     }
 }).listen(18422,'127.0.0.1');

@@ -1,3 +1,5 @@
 {
-  "node": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  "node": "C:\\IA-CAD\\work\\node\\node.exe",
+  "python": "C:\\IA-CAD\\work\\python\\python.exe",
+  "autocad_exe": "C:\\Program Files\\Autodesk\\AutoCAD LT 2027\\acadlt.exe"
 }

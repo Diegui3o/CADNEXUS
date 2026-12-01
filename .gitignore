@@ -74,3 +74,12 @@ node_modules/
 
 # Instaladores locales
 /interfaz/Cherry-Studio-*.exe
+
+# Ignorar pesados, librerias, backups, logs y claves
+*.zip
+*.sqlite
+*.log
+_backup-config/
+ErrorReports/
+interfaz/lib-dxf/
+interfaz/clave-local.txt

@@ -4,6 +4,7 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 cad = importlib.import_module("capas-ezdxf")
 sys.stdout.reconfigure(encoding="utf8")
 index = json.loads((Path(__file__).resolve().parent.parent/"outputs/textos-trz-lc.json").read_text(encoding="utf8"))

@@ -51,6 +51,19 @@ async function layerChoices(code) {
         files.map((name,i)=>(i+1)+'. '+name).join('\n\n');
     return {files,menu};
 }
+async function loadTrzIndex() {
+    try {
+        return { index: await json(path.join(root,'outputs'),'textos-trz.json'), usedLcFallback: false };
+    } catch (err) {
+        if (err?.code !== 'ENOENT') throw err;
+        try {
+            return { index: await json(path.join(root,'outputs'),'textos-trz-lc.json'), usedLcFallback: true };
+        } catch (err2) {
+            if (err2?.code === 'ENOENT') return null;
+            throw err2;
+        }
+    }
+}
 module.exports = async function consult(text,previous='') {
     const q = text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').trim();
     const single=q.match(/^apruebo 008 (idc[12]) ([a-f0-9]{12})[.!]?$/);
@@ -114,7 +127,9 @@ module.exports = async function consult(text,previous='') {
             }
             return require('./seguir-canal.cjs')(route,index)+'\nFuente: copias _lc TRZ verificadas.';
         }
-        const response=require('./seguir-canal.cjs')(route,await json(path.join(root,'outputs'),'textos-trz.json'));
+        const loadedTrz=await loadTrzIndex();
+        if(!loadedTrz) return 'No existe textos-trz.json ni textos-trz-lc.json en outputs.';
+        const response=require('./seguir-canal.cjs')(route,loadedTrz.index)+(loadedTrz.usedLcFallback?'\nNota: se utilizó el índice de copias _lc al no existir textos-trz.json.':'');
         if(response){
             const channel=response.match(/^Recorrido documental de SE031-AIM2-007-(IDC[12])\./)?.[1];
             if(!channel || /\b(?:origen|original)\b/.test(q)) return response;
@@ -202,7 +217,8 @@ module.exports = async function consult(text,previous='') {
         if (/\b_?lc\b|copia local/.test(q)) args.push('--lc');
         const report=await run('anomalias-trz.cjs',...args);
         if(args.includes('--lc') || !report.includes('Referencia:')) return report;
-        const tables=require('./seguir-canal.cjs').reviewTerminals(moduleId[1],await json(path.join(root,'outputs'),'textos-trz.json'));
+        const loadedTrz=await loadTrzIndex();
+        const tables=loadedTrz?require('./seguir-canal.cjs').reviewTerminals(moduleId[1],loadedTrz.index):'';
         return tables?report+'\n'+tables:report;
     }
     const codes = [...q.matchAll(/\b(?:in|pd)\d{4}\b/g)];
